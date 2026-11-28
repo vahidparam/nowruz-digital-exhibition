@@ -1,0 +1,64 @@
+.museum .heritage-chapter { background: rgb(38, 54, 42); color: rgb(241, 242, 229); }
+body.museum[data-theme]:has(.heritage-chapter.is-active) #chapter-rail { background: rgba(20, 37, 26, 0.68); backdrop-filter: blur(14px); }
+.heritage-track { position: relative; }
+.heritage-ready:not(.heritage-quiet) .heritage-track { height: calc(var(--visible-height,100dvh) + var(--heritage-travel)); }
+.museum .heritage-stage { height: var(--visible-height,100dvh); position: relative; overflow: hidden; isolation: isolate; }
+.heritage-ready:not(.heritage-quiet) .heritage-stage { position: sticky; top: 0px; }
+.heritage-clip { position: absolute; inset: 0px; z-index: 0; }
+.heritage-clip[data-heritage-clip="architecture"] { z-index: 1; clip-path: inset(calc((1 - var(--heritage-reveal,0))*100%) 0 0); }
+.heritage-clip :is(img, video), .heritage-static-architecture > img { position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.heritage-clip video { opacity: 0; }
+.heritage-clip.is-decoded video { opacity: 1; }
+.heritage-static-architecture { position: relative; height: var(--visible-height,100dvh); overflow: hidden; isolation: isolate; }
+.heritage-ready:not(.heritage-quiet) .heritage-static-architecture { display: none; }
+.heritage-quiet .heritage-clip video { display: none; }
+.heritage-chapter .scene-caption-scrim { z-index: 2; width: 49%; height: 62%; background: radial-gradient(at 24% 74%, rgba(20, 37, 26, 0.95) 0%, rgba(20, 37, 26, 0.9) 34%, transparent 73%); }
+.museum .heritage-chapter .film-masthead { z-index: 5; }
+.heritage-part { font-size: 11px; opacity: 0.8; margin-left: auto; }
+.museum .heritage-chapter .film-actions { margin-left: 22px; }
+.museum .heritage-chapter .film-actions a { font-size: 11px; min-height: 44px; display: inline-flex; align-items: center; text-decoration: underline rgba(238, 240, 223, 0.35); text-underline-offset: 6px; }
+.museum .heritage-chapter .film-caption { z-index: 4; bottom: calc(var(--journey-footer) + 102px); width: min(31%, 390px); }
+.museum .heritage-chapter .film-caption h3 { font-size: clamp(28px, 3.4vw, 51px); line-height: 1.13; }
+.museum .heritage-chapter .film-caption .film-body { max-width: 35ch; }
+.heritage-outline { position: absolute; z-index: 3; right: 3%; top: 29%; width: clamp(70px, 10vw, 135px); height: 35%; color: rgb(240, 233, 201); pointer-events: none; opacity: 0.38; }
+.heritage-outline :is(path, rect) { fill: none; stroke: currentcolor; stroke-width: 0.8; vector-effect: non-scaling-stroke; }
+.heritage-outline .woven-line { opacity: calc(1 - var(--heritage-arch,0)); }
+.heritage-outline .vault-line { opacity: var(--heritage-arch,0); stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--arch-draw,0)); }
+.heritage-thread { position: absolute; z-index: 4; left: var(--story-gutter); right: var(--story-gutter); bottom: calc(var(--journey-footer) + 25px); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; pointer-events: none; }
+.heritage-thread > span { position: relative; padding-top: 14px; font-size: 10px; color: rgb(225, 230, 206); opacity: 0.65; }
+.heritage-thread > span.is-current { opacity: 1; }
+.heritage-thread > span::before, .heritage-thread > span::after { content: ""; position: absolute; top: 0px; left: 0px; width: 100%; height: 1px; background: rgba(237, 240, 212, 0.3); }
+.heritage-thread > span::after { background: rgb(231, 233, 203); transform: scaleX(var(--rug-progress,0)); transform-origin: left center; }
+.heritage-thread > span + span::after { transform: scaleX(var(--architecture-progress,0)); }
+.heritage-thread > span + span { text-align: right; }
+.museum .heritage-reading { background: rgb(38, 54, 42); color: rgb(241, 242, 229); padding-bottom: calc(var(--journey-footer) + 50px); }
+.heritage-chapter > .frame-scroll { scroll-padding-top: calc(var(--journey-header) + 24px); scroll-padding-bottom: calc(var(--journey-footer) + 78px); }
+.heritage-reading .film-reading-heading > p:last-child, .heritage-reading .rug-reading-grid p { color: rgb(208, 218, 193); }
+.heritage-reading .rug-reading-grid { gap: 36px 7%; }
+.heritage-reading .rug-reading-grid article { scroll-margin-top: calc(var(--journey-header) + 24px); }
+.heritage-reading .rug-source { margin-top: 32px; }
+.heritage-reading .rug-next { flex-wrap: wrap; }
+.heritage-reading .rug-next a { scroll-margin-block: calc(var(--journey-header) + 24px) calc(var(--journey-footer) + 85px); }
+.heritage-reading a:focus-visible { outline: rgb(228, 233, 190) solid 2px; outline-offset: 5px; }
+html:not(.js) #exhibition > .heritage-chapter { overflow: visible; }
+html:not(.js) .heritage-chapter > .frame-scroll { max-height: none; }
+@media (max-width: 900px) {
+.heritage-chapter .scene-caption-scrim { width: 100%; height: 58%; background: radial-gradient(at 22% 82%, rgba(20, 37, 26, 0.96) 0%, rgba(20, 37, 26, 0.9) 36%, transparent 76%); }
+.museum .heritage-chapter .film-caption { left: 7%; right: 12%; width: auto; max-width: 400px; bottom: calc(var(--journey-footer) + 86px); }
+.museum .heritage-chapter .film-caption h3 { font-size: clamp(27px, 7.5vw, 38px); display: block; }
+.museum .heritage-chapter .film-caption .film-body { font-size: 12px; line-height: 1.75; max-width: 36ch; }
+.museum .heritage-chapter .film-persian { display: none; }
+.heritage-outline { width: 62px; right: 3%; top: 24%; height: 26%; opacity: 0.28; }
+.heritage-part { font-size: 10px; }
+.museum .heritage-chapter .film-actions { margin-left: 6px; }
+.museum .heritage-chapter .film-masthead { gap: 12px; }
+.heritage-thread { left: 7%; right: 7%; bottom: calc(var(--journey-footer) + 22px); }
+}
+@media (max-height: 500px) and (min-aspect-ratio: 1 / 1) {
+.museum .heritage-chapter .film-caption { bottom: calc(var(--journey-footer) + 60px); width: 44%; }
+.museum .heritage-chapter .film-caption h3 { font-size: 24px; }
+.museum .heritage-chapter .film-caption .film-body { display: none; }
+.heritage-outline { top: 25%; height: 38%; }
+.heritage-thread { bottom: calc(var(--journey-footer) + 12px); }
+.heritage-thread > span { font-size: 9px; padding-top: 7px; }
+}

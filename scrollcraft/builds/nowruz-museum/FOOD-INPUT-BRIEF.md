@@ -1,0 +1,5 @@
+# Turn the table by hand
+
+The user requests clickable food photographs and mouse-controlled spinning. Extend the existing turning table, using the same photographs and visual composition. The photographs themselves become accessible controls; do not add a separate strip of buttons. Clicking brings a dish forward by the nearest direction. Horizontal dragging follows the hand, can cross the first/last seam, and settles on the nearest dish when released. Vertical scrolling remains native and stays synchronized with the selected dish.
+
+Use document/window pointer listeners without native pointer lock or capture. Distinguish clicks from drags; preserve touch vertical reading, keyboard access, reduced motion, ordinary reading and the chapter restart behavior. Clear drag state on cancellation, blur, visibility changes and chapter exit. Verify actual mouse movement and pixel changes, all six image clicks, seam crossing in both directions, release outside the image, wheel handoff, reading return, resize, reset and the actual package. No new imagery, media, publishing or whole-site grammar.

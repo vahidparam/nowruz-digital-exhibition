@@ -1,0 +1,88 @@
+.museum .equinox-chapter { background: rgb(11, 23, 33); color: rgb(240, 237, 228); }
+.museum #exhibit-1 > .equinox-scroller { padding: 0px; }
+.equinox-track { padding-top: var(--journey-header); }
+.equinox-scene { position: relative; isolation: isolate; display: grid; grid-template-columns: 0.78fr 1.22fr; grid-template-rows: 1fr auto; column-gap: 4%; height: calc(100dvh - var(--journey-header) - var(--journey-footer)); min-height: 590px; padding: 24px 6% 28px 7.5%; overflow: hidden; }
+.equinox-ready:not(.equinox-static) .equinox-track { height: calc(100dvh - var(--journey-footer) + var(--equinox-travel)); }
+.equinox-ready:not(.equinox-static) .equinox-scene { position: sticky; top: var(--journey-header); min-height: 0px; }
+.equinox-copy { align-self: center; position: relative; z-index: 2; }
+.museum .equinox-copy h2 { font-size: clamp(42px, 4.8vw, 70px); line-height: 1.02; letter-spacing: -0.035em; margin: 22px 0px; min-height: 2.05em; }
+.equinox-copy > p:not(.museum-intro):not(.equinox-persian) { font-size: 17px; line-height: 1.7; color: rgb(182, 197, 205); max-width: 39ch; min-height: 5.1em; }
+.equinox-copy .museum-link { color: rgb(224, 191, 139); margin-top: 18px; }
+.armillary-figure { position: relative; align-self: center; grid-area: 1 / 2 / 3; width: 100%; min-width: 0px; margin: 0px; }
+.armillary-world { position: relative; width: min(100%, 74dvh); aspect-ratio: 1 / 1; margin-inline: auto; }
+.armillary-world > svg { position: absolute; inset: 0px; width: 100%; height: 100%; overflow: visible; }
+.armillary-dial { color: rgb(179, 173, 148); stroke: currentcolor; stroke-width: 0.65; opacity: 0.6; animation: 140s linear 0s infinite normal none running celestial-dial; }
+.armillary-dial .dial-stars { opacity: 0.7; }
+.armillary-back { stroke: rgb(124, 155, 170); stroke-width: 0.8; opacity: 0.38; }
+.armillary-back .equator-back { stroke-dasharray: 4, 7; }
+.armillary-back .ecliptic-back { stroke: rgb(226, 187, 126); stroke-width: 1.5; stroke-dasharray: 4, 7; }
+.armillary-front { z-index: 3; }
+.armillary-front .equator-front { stroke: rgb(166, 198, 209); stroke-width: 1.15; }
+.armillary-front .ecliptic-front { stroke: rgb(228, 190, 128); stroke-width: 1.8; }
+.armillary-earth { position: absolute; width: 41%; height: 41%; left: 29.5%; top: 29.5%; z-index: 2; border-radius: 50%; filter: drop-shadow(rgba(106, 171, 206, 0.15) 0px 0px 18px); }
+.armillary-earth img, .armillary-earth canvas { width: 100%; height: 100%; position: absolute; inset: 0px; }
+.armillary-earth canvas { opacity: 0; }
+.armillary-earth.has-globe canvas { opacity: 1; }
+.armillary-earth.has-globe img { opacity: 0; }
+#equinox-node { stroke: rgb(239, 207, 153); stroke-width: 0.8; opacity: var(--node-brightness,.35); }
+#equinox-sun > circle:nth-child(2) { fill: rgb(255, 218, 162); stroke: rgb(255, 242, 217); stroke-width: 1.3; }
+#equinox-sun > circle:last-child { fill: none; stroke: rgb(242, 188, 113); stroke-width: 0.8; }
+.armillary-labels text { fill: rgb(167, 184, 192); font: 13px "DM Sans", sans-serif; }
+.armillary-front .armillary-label { font: 18px "DM Sans", sans-serif; fill: rgb(182, 197, 201); }
+.armillary-front .armillary-label.gold { fill: rgb(228, 190, 128); }
+.armillary-origin { position: absolute; left: 0px; right: 0px; bottom: 26%; text-align: center; font-size: 10px; letter-spacing: 0.12em; color: rgb(167, 183, 190); }
+.armillary-figure figcaption { display: flex; justify-content: space-between; gap: 20px; font-size: 12px; color: rgb(145, 167, 180); padding: 5px 5%; }
+.equinox-timeline { position: relative; z-index: 4; padding-top: 20px; border-top: 1px solid rgb(82, 99, 107); }
+.equinox-readout { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 12px; color: rgb(182, 197, 205); }
+.equinox-readout strong { font-size: 14px; color: rgb(228, 190, 128); font-weight: 400; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.equinox-timeline label { display: block; margin-top: 12px; font-size: 12px; color: rgb(167, 183, 190); }
+.equinox-timeline input { display: block; width: 100%; margin: 10px 0px 0px; accent-color: rgb(215, 180, 128); cursor: ew-resize; }
+.museum .equinox-chapter .sky-notes { margin: 0px; padding: 30px 7.5% calc(var(--journey-footer) + 30px); background: rgb(16, 31, 41); border-top: 1px solid rgb(48, 69, 78); }
+.museum .equinox-chapter .sky-notes summary { font-size: 14px; padding: 15px 0px; }
+.museum .equinox-chapter .sky-notes-content { font-size: 16px; max-width: 900px; line-height: 1.75; }
+.museum .track-list > a.performance-link { display: grid; grid-template-columns: 1fr 24px; gap: 12px; width: 100%; text-align: left; border-bottom: 1px solid rgba(101, 116, 93, 0.4); padding: 14px 0px; transition: padding 220ms, color 220ms; }
+.museum .track-list > a > span:first-child { display: none; }
+.museum .track-list > a > span:nth-child(2) { font: 27px/1.1 var(--serif); }
+.museum .track-list > a small { display: block; font: 11px/1.5 var(--sans); color: rgb(184, 197, 172); margin-top: 7px; }
+.museum .chapter .armillary-dial, .museum .chapter .cosmos-orbits { animation-play-state: paused; }
+.museum .chapter.is-active .armillary-dial, .museum .chapter.is-active .cosmos-orbits { animation-play-state: running; }
+.museum .cosmos-orbits { animation: 150s linear 0s infinite normal none running opening-orbit; }
+.museum .reflection-orbits { animation: 130s linear 0s infinite normal none paused reflection-turn; }
+.museum .is-active .reflection-orbits { animation-play-state: running; }
+@keyframes celestial-dial {
+  100% { transform: rotate(360deg); }
+}
+@keyframes opening-orbit {
+  0% { transform: translate3d(calc(var(--look-x,0) * 16px),-50%,0) rotate(0); }
+  100% { transform: translate3d(calc(var(--look-x,0) * 16px),-50%,0) rotate(360deg); }
+}
+@keyframes reflection-turn {
+  100% { transform: rotate(360deg); }
+}
+@keyframes annotation-arrival {
+  0% { opacity: 0.25; transform: translateY(6px); }
+  100% { opacity: 1; transform: none; }
+}
+@media (max-height: 800px) and (min-width: 901px) {
+.equinox-scene { padding-block: 16px; }
+.museum .equinox-copy h2 { font-size: 51px; margin-block: 15px; }
+.equinox-copy > p:not(.museum-intro):not(.equinox-persian) { font-size: 16px; }
+.equinox-copy .museum-link { margin-top: 8px; }
+.equinox-timeline { padding-top: 12px; }
+.armillary-world { width: min(100%, 68dvh); }
+}
+@media (max-width: 900px) {
+.equinox-scene { grid-template-columns: 1fr; grid-template-rows: auto minmax(0px, 1fr) auto; gap: 6px; padding: 20px 7%; height: calc(100dvh - var(--journey-header) - var(--journey-footer)); min-height: 760px; }
+.equinox-copy { align-self: start; }
+.museum .equinox-copy h2 { font-size: clamp(35px, 6vw, 48px); margin: 10px 0px 12px; min-height: 0px; }
+.equinox-copy > p:not(.museum-intro):not(.equinox-persian) { font-size: 16px; line-height: 1.55; min-height: 0px; max-width: 49ch; }
+.equinox-copy .museum-link { display: none; }
+.armillary-figure { grid-area: 2 / 1; align-self: center; }
+.armillary-world { width: min(100%, 33dvh); }
+.armillary-figure figcaption { font-size: 11px; padding-inline: 0px; }
+.armillary-origin { font-size: 8px; }
+.equinox-timeline { grid-row: 3; padding-top: 10px; }
+.equinox-readout { font-size: 11px; }
+.equinox-timeline label { margin-top: 8px; }
+}
+.museum.motion-paused .armillary-dial, .museum.motion-paused .cosmos-orbits, .museum.motion-paused .reflection-orbits { animation-play-state: paused !important; }

@@ -1,0 +1,74 @@
+:root { --paper: #2a382b; --ink: #efefdf; --muted: #c2cbb5; --green: #81905a; --dark: #1b281f; --gold: #c1c88c; --line: #dce4b52b; --museum-night: #26362a; --museum-paper: #344432; --museum-light: #f1f1e3; --museum-muted: #c2cbb5; --museum-amber: #c1c88c; --story-blue: #26362a; --sc-canvas: #26362a; --sc-surface: #344432; --sc-ink: #efefdf; --sc-ink-soft: #c2cbb5; --sc-accent: #c1c88c; --sc-accent-ink: #26362a; }
+html { scrollbar-color: rgb(135, 151, 107) rgb(38, 54, 42); }
+::selection { background: rgb(188, 198, 143); color: rgb(38, 54, 42); }
+body.museum { background: rgb(38, 54, 42); color: rgb(239, 239, 223); }
+body.museum .site-header, body.museum .exhibition-footer, body.museum:has(.museum-cosmos.is-active) .site-header, body.museum:has(.museum-cosmos.is-active) .exhibition-footer { border-color: rgba(216, 223, 181, 0.133); background: rgba(38, 54, 42, 0.96) !important; color: rgb(239, 239, 223) !important; }
+body.museum[data-theme] #chapter-rail, body.museum:has(.museum-cosmos.is-active) #chapter-rail { --timeline-bg: #26362a; --timeline-ink: #c5cfaf; --timeline-rule: #c5cfaf38; color: rgb(227, 232, 207); background: linear-gradient(transparent, rgb(38, 54, 42) 65%); }
+.museum .brand .brand-symbol, .museum .journey-instruction { color: rgb(194, 203, 161); }
+body.museum .journey-instruction { color: rgb(194, 203, 161); }
+.museum .chapter-menu { background: rgb(43, 59, 44); color: rgb(239, 239, 223); border-color: rgba(216, 223, 181, 0.22); }
+.museum .chapter-menu :is(.menu-note, .motion-versions, .menu-note a), .museum .chapter-menu nav > a > span { color: rgb(194, 203, 181); }
+.museum .chapter-menu nav > a { border-color: rgba(216, 223, 181, 0.157); }
+.museum .chapter-menu h2 em { color: rgb(204, 211, 165); }
+.museum :is(button, a, [tabindex]):focus-visible { outline-color: rgb(212, 219, 169); }
+.museum :is(.museum-cosmos, .equinox-chapter, .museum-arrival) { color: rgb(239, 239, 223); background: rgb(38, 54, 42); }
+.museum .museum-cosmos .cosmos-scene, .museum .equinox-scene, .museum .museum-arrival .museum-scene { color: rgb(239, 239, 223); background: radial-gradient(at 77% 28%, rgb(83, 96, 68) 0%, rgb(52, 69, 49) 44%, rgb(36, 52, 41) 100%); }
+.museum .cosmos-copy h1 { color: rgb(241, 241, 227); }
+.museum .cosmos-copy .museum-intro, .museum .cosmos-copy .museum-lead, .museum .cosmos-footnote, .museum .cosmos-footnote > span { color: rgb(203, 211, 183); }
+.museum .museum-link { color: rgb(227, 231, 206); border-color: rgba(193, 206, 156, 0.44); }
+.museum .brand .brand-symbol { color: rgb(197, 204, 152); }
+.museum .celadon-orbit { stroke: rgba(210, 217, 168, 0.36); }
+.museum .celadon-orbit circle { fill: rgb(210, 217, 168); }
+.museum .celadon-boteh { stroke: rgb(209, 216, 170); }
+.museum .earth-ground { background: rgb(17, 28, 21); opacity: 0.38; }
+.museum .museum-stars { filter: none; opacity: 0.35; }
+.museum .cosmos-earth { filter: brightness(1.4); }
+body:has(.museum-cosmos.is-active) .shared-celestial-world .armillary-earth img { filter: brightness(1.4); }
+.museum .shared-celestial-world .armillary-earth { filter: drop-shadow(rgba(20, 33, 24, 0.4) 18px 28px 24px); }
+.museum .equinox-copy h2 .equinox-name { color: rgb(208, 215, 167); }
+.museum .equinox-narrative :is(h3, p), .museum .equinox-readout { color: rgb(215, 223, 199); }
+.museum .equinox-readout strong, .museum .equinox-copy .museum-link { color: rgb(217, 219, 168); }
+.museum :is(.armillary-dial, .armillary-back, .armillary-front) { color: rgb(192, 203, 152); stroke: rgb(192, 203, 152); }
+.museum .armillary-front .equator-front { stroke: rgb(197, 210, 183); }
+.museum .armillary-front .ecliptic-front { stroke: rgb(224, 195, 138); }
+.museum .armillary-labels text, .museum .armillary-front .armillary-label { fill: rgb(210, 218, 190); }
+.museum .armillary-origin, .museum .armillary-figure figcaption, .museum .arrival-film-caption, .museum .arrival-context { color: rgb(193, 206, 176); }
+.museum .equinox-chapter .sky-notes { color: rgb(232, 236, 217); background: rgb(45, 60, 45); border-color: rgba(216, 223, 181, 0.157); }
+.museum .arrival-copy, .museum .arrival-copy .museum-lead, .museum .arrival-copy .museum-intro { color: rgb(239, 239, 223); }
+.museum .arrival-reading-ground { background: radial-gradient(at 20% 45%, rgba(38, 54, 42, 0.98) 0%, rgba(38, 54, 42, 0.93) 42%, rgba(38, 54, 42, 0.5) 58%, transparent 74%); }
+.museum .arrival-lattice { stroke: rgb(210, 217, 168); }
+.museum .preparation-home, .museum .food-chapter, .museum .resources-chapter, .museum .community-chapter, .museum .creator-chapter, .museum .ritual-chapter, .museum .narrative-reading, .museum .film-reading, .museum .narrative-fire .narrative-reading, .museum .film-instruments .film-reading { background: rgb(45, 61, 46); color: rgb(239, 239, 223); }
+.museum .preparation-home .preparation-content, .museum .preparation-home .preparation-action { color: rgb(233, 237, 216); }
+.museum .preparation-home .preparation-content .preparation-kicker { color: rgb(201, 210, 173); }
+.museum .preparation-home .preparation-visual { border-color: rgba(216, 223, 181, 0.29); box-shadow: rgba(19, 35, 25, 0.333) 12px 28px 44px; }
+.museum .collection-item, .museum .chapter-copy { color: rgb(239, 239, 223); }
+.museum :is(.collection-lead, .collection-item p, .chapter-copy > p, .ritual-heading > p, .ritual-detail > p, .resource-list p, .community-values p) { color: rgb(200, 210, 187); }
+.museum :is(.collection-tabs a, .collection-item, .ritual-stop, .resource-list > a, .community-values) { border-color: rgba(180, 192, 153, 0.26); }
+.museum .collection-item .dish-copy .eyebrow, .museum .collection-item .persian { color: rgb(190, 203, 164); }
+.museum .welcome-folio figcaption { color: rgb(77, 99, 72); }
+.museum .film-reading-heading > p:last-child, .museum .narrative-fire .narrative-reading :is(.film-reading-heading > p, .ritual-source), .museum .film-instruments .film-reading-heading > p:last-child, .museum .film-reading :is(.film-note, h3 [lang="fa"]), .museum .fire-verse p { color: rgb(200, 210, 176); }
+.museum .film-reading-list > li { border-color: rgba(183, 196, 150, 0.26); }
+.museum .sound-performances { background: rgb(41, 59, 44); color: rgb(239, 239, 223); }
+body.museum #exhibit-6, .museum .reflection-chapter, .museum .colophon { background: rgb(41, 59, 44); color: rgb(239, 239, 223); }
+.museum .reflection-inner, .museum .colophon > .museum-wish-echo { color: rgb(231, 236, 213); }
+.museum #exhibit-6 .reflection-inner .lead { color: rgb(201, 211, 184) !important; }
+.museum .reflection-inner :is(.museum-wish-note, .text-link), .museum .museum-wishes { color: rgb(203, 213, 183); }
+.museum .museum-wishes label { border-color: rgba(201, 211, 171, 0.376); }
+.museum .museum-wishes label:has(input:checked) { background: rgb(194, 203, 153); color: rgb(38, 54, 42); border-color: rgb(194, 203, 153); }
+.museum .colophon { border-color: rgba(201, 211, 171, 0.22); }
+.museum .colophon > .persian { color: rgb(212, 217, 176); }
+.rug-reading-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; max-width: 1050px; margin-bottom: 48px; }
+.rug-reading-grid article { border-top: 1px solid rgba(198, 206, 165, 0.31); padding-top: 24px; }
+.rug-reading-grid h3 { font-size: 28px; line-height: 1.3; margin-bottom: 18px; }
+.rug-reading-grid p { font-size: 15px; line-height: 1.9; color: rgb(203, 213, 189); }
+.rug-source { max-width: 74ch; font-size: 12px; line-height: 1.9; color: rgb(187, 201, 172); }
+.rug-source a { text-decoration: underline; text-underline-offset: 4px; }
+.rug-next { margin-top: 30px; display: flex; gap: 32px; align-items: center; }
+.rug-next :is(a, button) { min-height: 44px; padding-block: 12px; border-bottom: 1px solid rgba(183, 196, 150, 0.42); font-size: 12px; }
+@media (hover: hover) and (pointer: fine) {
+.museum .chapter-menu nav > a:hover { color: rgb(239, 239, 223); background: rgba(193, 206, 156, 0.07); }
+}
+@media (max-width: 900px) {
+.museum .arrival-reading-ground { background: linear-gradient(rgba(38, 54, 42, 0.98) 0%, rgba(38, 54, 42, 0.933) 75%, transparent); }
+.rug-reading-grid { grid-template-columns: 1fr; gap: 32px; }
+}

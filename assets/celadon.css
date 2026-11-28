@@ -1,0 +1,212 @@
+:root { --paper: #e4e9e0; --ink: #243d34; --muted: #52675b; --green: #354e3c; --dark: #202d25; --gold: #647747; --line: #314e382b; --serif: 'Poppins',sans-serif; --sans: 'Poppins',sans-serif; --museum-night: #dce4da; --museum-paper: #e9ede5; --museum-light: #f0f2eb; --museum-muted: #52675b; --museum-amber: #607044; --story-blue: #dce4da; --story-ink: #f4f3e9; --sc-canvas: #dce4da; --sc-surface: #e9ede5; --sc-ink: #243d34; --sc-ink-soft: #52675b; --sc-accent: #607044; --sc-accent-ink: #f0f2eb; --sc-font-display: 'Poppins',sans-serif; --sc-font-text: 'Poppins',sans-serif; --calligraphy: 'Noto Nastaliq Urdu',serif; }
+html { scrollbar-color: #839580 var(--paper); }
+::selection { background: rgb(165, 182, 155); color: rgb(32, 57, 46); }
+.museum { background: var(--paper); color: var(--ink); }
+.museum h1, .museum h2, .museum h3 { font-weight: 400; letter-spacing: -0.055em; text-wrap: balance; }
+.museum p { text-wrap: pretty; }
+.museum :is(button, a, [tabindex]):focus-visible { outline: rgb(113, 134, 78) solid 2px; outline-offset: 5px; }
+.museum :is(button, a):active { transform: translateY(1px); }
+.museum [lang="fa"], .museum .persian, .museum .equinox-name { font-family: var(--calligraphy); line-height: 2; font-weight: 400; }
+.museum :is(.frame-crosshair, .frame-sequence, .frame-geometry, .object-index) { display: none; }
+.museum :is(.narrative-hatch, .narrative-dots, .narrative-engraving, .arrival-hatch, .passage-hatch, .passage-weave) { display: none; }
+.cosmos-print::before { display: none; }
+.cosmos-print::after { display: none; }
+.museum .site-header { border-bottom: 1px solid rgba(52, 78, 52, 0.125); }
+.museum .brand { font-size: 16px; font-weight: 500; letter-spacing: 0.15em; gap: 12px; }
+.museum .brand small { font-size: 8px; letter-spacing: 0.07em; margin-top: 6px; }
+.museum .brand-symbol { width: 30px; height: 36px; display: grid; place-items: center; color: rgb(96, 112, 68); }
+.museum .brand .brand-symbol { color: rgb(96, 112, 68); }
+.brand-symbol svg { width: 29px; height: 36px; }
+.menu-toggle { display: flex; align-items: center; gap: 14px; min-height: 44px; }
+.menu-toggle svg { width: 20px; height: 20px; }
+.museum .site-header, .museum .exhibition-footer, body.museum:has(.museum-cosmos.is-active) .site-header, body.museum:has(.museum-cosmos.is-active) .exhibition-footer { background: rgba(228, 233, 224, 0.96) !important; color: rgb(36, 61, 52) !important; }
+body.museum[data-theme] #chapter-rail, body.museum:has(.museum-cosmos.is-active) #chapter-rail { --timeline-bg: #e4e9e0; --timeline-ink: #53664f; color: rgb(52, 77, 57); background: linear-gradient(transparent, rgb(228, 233, 224) 65%); }
+.museum #chapter-rail .timeline-label { font-size: 10px; font-weight: 500; }
+.museum .chapter-rail a[aria-current="step"] { color: rgb(52, 77, 57); }
+.museum .exhibition-footer { border-top: 1px solid rgba(52, 78, 52, 0.125); }
+.museum .footer-controls button { min-height: 44px; min-width: 44px; font-weight: 500; }
+.museum .footer-controls button:disabled { opacity: 0.3; cursor: default; }
+.museum #current-title { font-size: 11px; }
+.museum .journey-instruction { color: rgb(80, 98, 73); opacity: 1; }
+.museum .chapter-menu { background: rgb(233, 237, 229); color: rgb(36, 61, 52); border: 1px solid rgba(83, 102, 79, 0.25); box-shadow: rgba(33, 59, 48, 0.25) 0px 24px 90px; }
+.museum .chapter-menu::backdrop { background: rgba(32, 51, 44, 0.4); backdrop-filter: blur(8px); }
+.museum .chapter-menu h2 { font-size: clamp(38px, 5vw, 68px); line-height: 1.15; }
+.museum .chapter-menu nav > a { padding-block: 14px; min-height: 48px; font-size: 14px; border-color: rgba(52, 78, 52, 0.15); }
+.museum .chapter-menu nav > a > span { color: rgb(104, 124, 88); }
+.museum .chapter-menu .menu-note { color: rgb(82, 103, 91); }
+.museum .chapter-menu .motion-versions { border-color: rgba(52, 78, 52, 0.15); }
+.museum .museum-cosmos, .museum .equinox-chapter, .museum .museum-arrival { color: rgb(36, 61, 52); background: rgb(220, 228, 218); }
+.museum .museum-cosmos .cosmos-scene, .museum .equinox-scene, .museum .museum-arrival .museum-scene { color: rgb(36, 61, 52); background: radial-gradient(at 76% 28%, rgb(240, 243, 233) 0%, rgb(225, 232, 220) 45%, rgb(210, 221, 206) 100%); }
+.museum .museum-cosmos .cosmos-scene { padding-top: calc(var(--journey-header) + 35px); }
+.museum .cosmos-copy { max-width: 53%; z-index: 7; }
+.museum .cosmos-copy h1 { color: rgb(36, 61, 52); font-size: clamp(58px, 6.3vw, 100px); line-height: 1.12; letter-spacing: -0.075em; margin-block: 22px 25px; }
+.museum .cosmos-copy h1 span { white-space: nowrap; }
+.museum .cosmos-copy .museum-intro { color: rgb(77, 100, 78); font-size: 12px; letter-spacing: 0.02em; }
+.museum .cosmos-copy .museum-lead { color: rgb(75, 97, 82); font-size: 16px; font-weight: 400; line-height: 1.8; }
+.museum .museum-link { color: rgb(53, 78, 60); border-color: rgba(82, 107, 71, 0.35); font-size: 12px; padding-bottom: 10px; }
+.museum .cosmos-copy .museum-link { display: inline-flex; gap: 26px; align-items: center; margin-top: 26px; }
+.museum .cosmos-copy .museum-link::after { content: "↗"; font-size: 19px; }
+.museum .cosmos-earth { width: min(36vw, 58dvh, 640px); left: 56%; top: 48%; }
+.museum .cosmos-footnote { color: rgb(83, 103, 71); }
+.museum .cosmos-footnote > span { font-family: var(--calligraphy); font-size: 30px; line-height: 2.2; }
+.museum .museum-stars { opacity: 0.2; filter: brightness(0.45) sepia(1) saturate(0.4); }
+.museum .cosmos-depth { perspective: 1000px; }
+.celadon-orbit, .celadon-boteh, .earth-ground { position: absolute; pointer-events: none; }
+.celadon-orbit { width: 56vw; height: 66dvh; left: 46%; top: 16%; stroke: rgba(108, 128, 86, 0.282); stroke-width: 0.65; fill: none; transform: translate3d(calc(var(--earth-px,0) * -18px),calc(var(--earth-py,0) * -12px),0) rotate(-19deg); }
+.celadon-boteh { fill: none; stroke: rgb(98, 118, 80); stroke-width: 0.8; overflow: visible; }
+.boteh-far { width: 150px; height: 300px; right: 4%; top: 14%; opacity: 0.26; transform: translate3d(calc(var(--earth-px,0) * -14px),calc(var(--earth-py,0) * -10px),0) rotate(20deg); }
+.boteh-near { width: 180px; height: 360px; right: 26%; bottom: 10%; z-index: 8; opacity: 0.44; transform: translate3d(calc(var(--earth-px,0) * 30px),calc(var(--earth-py,0) * 20px),0) rotate(-24deg); }
+.earth-ground { width: 30vw; height: 38px; right: 9%; top: 76%; border-radius: 50%; background: rgb(64, 80, 56); opacity: 0.15; filter: blur(18px); transform: translate3d(calc(var(--earth-px,0) * -22px),calc(var(--earth-py,0) * -8px),0) scaleY(.55); }
+.museum .shared-celestial-world .armillary-earth { filter: drop-shadow(rgba(38, 59, 44, 0.2) 18px 28px 24px); }
+.museum .equinox-copy h2 { font-size: clamp(36px, 4vw, 62px); line-height: 1.15; }
+.museum .equinox-copy h2 .equinox-name { color: rgb(86, 110, 78); font: 400 .48em/2 var(--calligraphy); }
+.museum .equinox-narrative :is(h3, p), .museum .equinox-readout { color: rgb(61, 85, 68); }
+.museum .equinox-readout strong, .museum .equinox-copy .museum-link { color: rgb(89, 109, 54); }
+.museum .equinox-timeline { border-color: rgba(98, 118, 80, 0.333); }
+.museum .armillary-dial, .museum .armillary-back, .museum .armillary-front { color: rgb(101, 117, 75); stroke: rgb(101, 117, 75); }
+.museum .armillary-front .equator-front { stroke: rgb(97, 121, 86); }
+.museum .armillary-front .ecliptic-front { stroke: rgb(161, 126, 65); }
+.museum .armillary-labels text, .museum .armillary-front .armillary-label { fill: rgb(82, 102, 78); font-family: var(--sans); }
+.museum .armillary-origin, .museum .armillary-figure figcaption, .museum .arrival-context, .museum .arrival-film-caption { color: rgb(75, 99, 81); }
+.museum .equinox-chapter .sky-notes { background: rgb(228, 233, 222); color: rgb(36, 61, 52); border-color: rgba(98, 118, 80, 0.267); }
+.museum .equinox-static .museum-stars { inset: 0px; width: 100%; height: 100%; transform: none; }
+.museum .arrival-copy, .museum .arrival-copy .museum-lead, .museum .arrival-copy .museum-intro { color: rgb(36, 61, 52); }
+.museum .arrival-copy::before, .museum .arrival-copy::after { display: none; }
+.arrival-reading-ground { position: absolute; left: 0px; top: 0px; width: 59%; height: 100%; z-index: 5; pointer-events: none; opacity: max(var(--cloud-alpha,0),var(--arrival-paper,0)); background: radial-gradient(at 20% 45%, rgba(231, 237, 224, 0.98) 0%, rgba(231, 237, 224, 0.93) 42%, rgba(231, 237, 224, 0.5) 58%, transparent 74%); }
+.museum .arrival-copy h2 { font-size: clamp(48px, 5.2vw, 80px); line-height: 1.12; }
+.museum .arrival-lattice { stroke: rgb(96, 117, 75); opacity: calc(var(--arrival-lattice,0) * .14); }
+.museum .shared-home-passage { display: none; }
+.museum .preparation-home { background: rgb(231, 235, 225); color: rgb(36, 61, 52); }
+.museum .preparation-home .preparation-content, .museum .preparation-home .preparation-action { color: rgb(36, 61, 52); }
+.museum .preparation-home .preparation-content .preparation-kicker { color: rgb(97, 117, 80); }
+.museum .preparation-home .preparation-visual { border-radius: 46% 46% 4px 4px; border-color: rgba(100, 122, 84, 0.25); box-shadow: rgba(52, 76, 50, 0.15) 12px 28px 44px; }
+.museum .reflection-chapter, .museum .colophon { background: rgb(220, 228, 218); color: rgb(36, 61, 52); }
+body.museum #exhibit-6 { background: rgb(220, 228, 218); }
+.museum #exhibit-6 .reflection-inner .lead { color: rgb(79, 101, 76) !important; }
+.museum .reflection-inner, .museum .colophon > .museum-wish-echo { color: rgb(52, 77, 57); }
+.museum .reflection-inner h2 { font-size: clamp(38px, 4.6vw, 70px); line-height: 1.17; }
+.museum .reflection-inner :is(.lead, .museum-wish-note, .text-link) { color: rgb(79, 101, 76); }
+.museum .museum-wishes { color: rgb(52, 77, 57); }
+.museum .museum-wishes label { border-color: rgba(106, 125, 87, 0.31); }
+.museum .museum-wishes label:has(input:checked) { background: rgb(78, 103, 69); color: rgb(241, 243, 233); border-color: rgb(78, 103, 69); }
+.museum .colophon { border: 1px solid rgba(100, 122, 84, 0.23); }
+.museum .food-chapter, .museum .resources-chapter, .museum .community-chapter, .museum .creator-chapter, .museum .ritual-chapter { background: rgb(233, 237, 229); color: rgb(36, 61, 52); }
+.museum .chapter-copy h2 { line-height: 1.12; }
+.museum :is(.collection-emblem, .story-emblem) { stroke: rgb(114, 131, 85); color: rgb(114, 131, 85); opacity: 0.2; }
+.museum .collection-item { border-color: rgba(112, 131, 95, 0.27); }
+.museum .narrative-chapter, .museum .narrative-stage, .museum .film-instruments, .museum .film-instruments .film-stage { background: rgb(32, 42, 35); }
+.museum .narrative-caption::before { background: radial-gradient(at 42% 60%, rgba(23, 37, 29, 0.91) 0%, rgba(23, 37, 29, 0.68) 45%, transparent 73%); }
+.museum .narrative-stage::before { background: linear-gradient(rgba(23, 37, 29, 0.5), transparent 22%, transparent 72%, rgba(23, 37, 29, 0.5)); }
+.museum .narrative-stage[data-shot="table"] .narrative-media { background: rgb(32, 42, 35); }
+.museum .narrative-body { color: rgb(240, 240, 229); }
+.museum .narrative-kicker { display: none; }
+.museum .narrative-caption h3 { font-size: clamp(38px, 3.8vw, 60px); line-height: 1.13; }
+.museum .narrative-persian { font-family: var(--calligraphy); line-height: 2; font-size: 25px; color: rgb(216, 223, 190); }
+.museum .narrative-fire .narrative-reading, .museum .film-instruments .film-reading { background: rgb(220, 228, 218); color: rgb(36, 61, 52); }
+.museum .narrative-reading, .museum .film-reading { background: rgb(233, 237, 229); color: rgb(36, 61, 52); }
+.museum .narrative-fire .narrative-reading :is(.film-reading-heading > p, .ritual-source), .museum .film-instruments .film-reading-heading > p:last-child, .museum .film-reading :is(.film-note, h3 [lang="fa"]), .museum .fire-verse p { color: rgb(82, 103, 71); }
+.museum .film-reading-list > li { border-color: rgba(100, 122, 84, 0.25); }
+.museum .film-instruments .film-media { inset: 0px; }
+.museum .film-instruments :is(.film-poster, .scrub-film) { object-fit: cover; object-position: 50% 50%; }
+.museum .film-instruments .film-stage::before { display: none; }
+.museum .film-instruments .film-stage::after { height: calc(var(--journey-footer) + 115px); background: linear-gradient(transparent, rgba(21, 34, 25, 0.7)); }
+.museum .film-instruments .film-caption { width: min(29%, 360px); bottom: calc(var(--journey-footer) + 142px); }
+.museum .film-instruments .film-caption::before { background: radial-gradient(rgba(23, 37, 29, 0.91) 8%, rgba(23, 37, 29, 0.77) 36%, transparent 70%); }
+.museum .film-caption h3 { font-family: var(--sans); font-size: clamp(43px, 4.3vw, 66px); line-height: 1.13; }
+.museum .film-caption .film-persian { font-family: var(--calligraphy); font-size: 28px; line-height: 2; margin-block: 7px 16px; }
+.museum .film-body { font-size: 14px; max-width: 35ch; }
+.museum .film-note { color: rgb(216, 223, 190); font-size: 11px; }
+.museum :is(.film-controls, .narrative-controls) { gap: 8px; border-top: 0px; }
+.museum :is(.film-controls, .narrative-controls) button { min-height: 48px; font-size: 12px; padding-inline: 12px; color: rgb(229, 234, 220); border-radius: 4px; border: 1px solid rgba(230, 238, 218, 0.19); background: rgba(30, 44, 35, 0.4); transition: background 160ms ease-out, color 160ms ease-out; }
+.museum :is(.film-controls, .narrative-controls) button::before, .museum :is(.film-controls, .narrative-controls) button::after { display: none; }
+.museum :is(.film-controls, .narrative-controls) button[aria-pressed="true"] { color: rgb(35, 61, 48); background: rgb(225, 233, 216); border-color: rgb(225, 233, 216); }
+.museum .narrative-fire .narrative-controls { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+.museum .film-instruments .film-control-dot { display: none; }
+.museum .narrative-fire [data-shot="jump"] .narrative-media { inset: 0px; height: auto; }
+.museum .narrative-fire [data-shot="jump"] :is(.narrative-video, .narrative-still) { object-fit: cover; object-position: 50% 48%; }
+.museum .narrative-fire [data-shot="jump"] .narrative-caption { opacity: 0; pointer-events: none; }
+.museum .narrative-fire [data-shot="family"] .narrative-media::after { background: rgb(32, 42, 35); }
+.museum .narrative-fire [data-shot="flame"] .narrative-media::after { background: rgb(32, 42, 35); }
+body.museum:has(:is(.narrative-chapter, .film-instruments).is-active) .site-header { border-color: rgba(226, 233, 213, 0.1); background: linear-gradient(rgba(23, 37, 29, 0.8), transparent) !important; color: rgb(240, 242, 231) !important; }
+body.museum:has(:is(.narrative-chapter, .film-instruments).is-active) .brand-symbol { color: rgb(211, 221, 186); }
+body.museum:has(:is(.narrative-chapter, .film-instruments).is-active) .journey-instruction { color: rgb(213, 222, 201); }
+body.museum:has(:is(.narrative-chapter, .film-instruments).is-active) .exhibition-footer { background: rgba(32, 45, 37, 0.96) !important; color: rgb(240, 242, 231) !important; }
+body.museum:has(:is(.narrative-chapter, .film-instruments).is-active) #chapter-rail { --timeline-bg: #202d25; --timeline-ink: #d8e1c9; background: linear-gradient(transparent, rgb(32, 45, 37) 70%); color: rgb(227, 233, 216); }
+body.museum:has(.is-active.story-paper) :is(.site-header, .exhibition-footer) { background: rgba(237, 240, 231, 0.96) !important; color: rgb(36, 61, 52) !important; }
+body.museum:has(.is-active.story-paper) #chapter-rail { --timeline-bg: #edf0e7; --timeline-ink: #53664f; color: rgb(52, 77, 57); background: linear-gradient(transparent, rgb(237, 240, 231) 70%); }
+.museum .story-paper .narrative-stage { color: rgb(36, 61, 52); background: rgb(237, 240, 231); }
+.museum .story-paper .narrative-body { color: rgb(66, 88, 69); }
+.museum .story-paper .narrative-controls button { color: rgb(52, 77, 57); border-color: rgba(100, 122, 84, 0.25); background: rgba(233, 237, 229, 0.8); }
+.museum .story-paper .narrative-controls button[aria-pressed="true"] { color: rgb(240, 242, 231); background: rgb(78, 103, 69); }
+@media (hover: hover) and (pointer: fine) {
+.museum :is(.film-controls, .narrative-controls) button:hover { background: rgba(209, 221, 196, 0.22); }
+.museum :is(.film-controls, .narrative-controls) button[aria-pressed="true"]:hover { background: rgb(239, 242, 229); }
+.museum .chapter-menu nav > a:hover { color: rgb(82, 109, 60); background: rgba(215, 224, 205, 0.4); }
+.museum .cosmos-copy .museum-link:hover { border-color: rgb(53, 78, 60); }
+}
+@media (max-width: 900px) {
+.arrival-reading-ground { top: 0px; width: 100%; height: calc(var(--journey-header) + 410px); opacity: max(.9,var(--cloud-alpha,0)); background: linear-gradient(rgba(231, 237, 224, 0.98) 0%, rgba(231, 237, 224, 0.933) 75%, transparent); }
+.museum .cosmos-copy { max-width: 100%; }
+.museum .cosmos-copy h1 { font-size: clamp(45px, 8.2vw, 72px); margin-block: 18px; }
+.museum .cosmos-earth { width: min(48vw, 42dvh); left: 42%; top: 65%; }
+.celadon-orbit { width: 86vw; left: 19%; top: 41%; height: 39dvh; }
+.boteh-far { width: 90px; height: 180px; top: 44%; }
+.boteh-near { width: 95px; height: 190px; right: 58%; bottom: 15%; }
+.earth-ground { width: 43vw; right: 14%; top: 81%; height: 24px; }
+.museum .equinox-copy h2 { font-size: 36px; }
+.museum .film-instruments .film-caption { left: var(--story-gutter); right: var(--story-gutter); width: auto; bottom: calc(var(--journey-footer) + 142px); }
+.museum .film-caption h3 { font-size: 40px; }
+.museum .film-instruments .film-caption .film-persian { position: static; font-size: 24px; margin: 0px 0px 12px; }
+.museum .film-instruments .film-caption h3 { padding: 0px; }
+.museum .film-instruments .film-note { display: none; }
+.museum .film-instruments .film-caption::before { inset: -36px -30px -35px; background: radial-gradient(at 35% 65%, rgba(23, 37, 29, 0.95), rgba(23, 37, 29, 0.68) 58%, transparent 78%); }
+.museum .film-instruments .film-controls { display: grid; grid-template-columns: repeat(5, minmax(0px, 1fr)); gap: 5px; left: 24px; right: 24px; bottom: calc(var(--journey-footer) + 32px); }
+.museum .film-instruments .film-controls button { padding-inline: 4px; min-width: 0px; min-height: 44px; font-size: 9px; letter-spacing: -0.03em; text-align: center; }
+.museum .film-instruments .film-masthead { left: 24px; right: 24px; }
+.museum .film-instruments .film-masthead h2 { font-size: 12px; }
+.museum .film-instruments .film-actions button { font-size: 10px; }
+.museum .narrative-caption h3 { font-size: clamp(32px, 8vw, 46px); }
+.museum .narrative-fire [data-shot="family"] .narrative-caption { width: auto; max-width: none; }
+.museum .narrative-controls button { font-size: 11px; min-height: 44px; padding-inline: 7px; }
+.museum .narrative-fire [data-shot="jump"] .narrative-media { inset: 0px; max-height: none; }
+.museum .narrative-fire [data-shot="jump"] :is(.narrative-video, .narrative-still) { object-fit: cover; }
+.museum .narrative-fire [data-shot="jump"] .narrative-controls { background: none; }
+.museum .narrative-stage[data-shot="table"] .narrative-caption::before { background: linear-gradient(transparent, rgba(32, 42, 35, 0.93) 28%); }
+}
+@media (max-width: 600px) {
+.museum .arrival-earth { width: 76vw; left: 20%; top: 70%; }
+.museum .cosmos-copy h1 { font-size: clamp(39px, 10.7vw, 60px); }
+.museum .cosmos-copy .museum-lead { font-size: 13px; line-height: 1.8; }
+.museum .cosmos-copy .museum-intro { font-size: 10px; }
+.museum .cosmos-copy .museum-link { margin-top: 18px; font-size: 11px; }
+.museum .cosmos-earth { width: min(62vw, 33dvh); left: 31%; top: 68%; }
+.museum .cosmos-footnote > span { font-size: 22px; }
+.boteh-near { right: 64%; width: 72px; height: 144px; bottom: 15%; }
+.boteh-far { width: 64px; height: 128px; top: 48%; }
+.earth-ground { top: 80%; }
+.museum .equinox-copy h2 { font-size: 30px; }
+.museum .arrival-copy h2 { font-size: 42px; }
+.museum .film-instruments .film-caption { bottom: calc(var(--journey-footer) + 122px); }
+.museum .film-caption h3 { font-size: 36px; }
+.museum .film-caption .film-body { font-size: 12px; line-height: 1.7; }
+.museum .film-caption .film-persian { font-size: 22px; }
+.museum .film-instruments .film-caption .tar-listen { font-size: 11px; margin-top: 7px; }
+.museum .film-instruments .film-sound-credit { font-size: 9px; }
+.museum #chapter-rail .timeline-label { font-size: 8px; }
+.museum .brand { font-size: 13px; gap: 9px; }
+.museum .brand small { font-size: 7px; }
+.museum .brand-symbol { width: 24px; }
+.museum .menu-toggle { font-size: 12px; }
+.museum .chapter-menu nav > a { font-size: 12px; }
+.museum .reflection-inner h2 { font-size: 34px; }
+}
+@media (max-height: 730px) and (max-width: 600px) {
+.museum .museum-cosmos .cosmos-scene { padding-top: calc(var(--journey-header) + 18px); }
+.museum .cosmos-copy h1 { font-size: 39px; margin-block: 12px; }
+.museum .cosmos-earth { width: 29dvh; top: 70%; left: 40%; }
+.museum .cosmos-copy .museum-link { margin-top: 9px; }
+.museum .film-instruments .film-caption .film-persian { display: none; }
+.museum .film-instruments .film-caption { bottom: calc(var(--journey-footer) + 102px); }
+.museum .film-caption h3 { font-size: 32px; }
+}
+html[data-motion="reduced"] :is(.celadon-boteh, .celadon-orbit, .earth-ground) { transform: none; }

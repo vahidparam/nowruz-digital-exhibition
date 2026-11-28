@@ -1,0 +1,20 @@
+.museum #chapter-rail { --rail-gutter: clamp(18px,5vw,116px); display: grid; grid-template-columns: repeat(var(--rail-count,14),minmax(64px,1fr)); padding: 0 var(--rail-gutter); gap: 0px; overflow: auto hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
+.museum #chapter-rail::-webkit-scrollbar { display: none; }
+.museum #chapter-rail::before, .museum #chapter-rail .timeline-fill { left: var(--route-start,32px); right: auto; width: var(--route-width,calc(100% - 64px)); top: calc(100% - 10px); }
+.museum #chapter-rail a, .museum #chapter-rail a[data-milestone] { display: flex; height: 100%; width: 100%; min-width: 0px; padding: 0px; align-items: center; justify-content: flex-start; }
+.museum #chapter-rail a::after { content: ""; display: block; width: 4px; height: 4px; top: calc(100% - 12px); left: 50%; border: 1px solid rgb(197, 207, 175); border-radius: 50%; background: var(--timeline-bg); transform: translateX(-50%); }
+.museum #chapter-rail a[data-milestone]::after { width: 6px; height: 6px; top: calc(100% - 13px); }
+.museum #chapter-rail a[data-visited]::after { background: rgb(174, 189, 146); }
+.museum #chapter-rail a[aria-current]::after { width: 8px; height: 8px; top: calc(100% - 14px); background: rgb(215, 223, 174); border-color: rgb(215, 223, 174); border-radius: 50%; }
+.museum #chapter-rail a .timeline-label { display: block; position: absolute; top: 3px; font-size: 10px; font-weight: 400; line-height: 1.5; letter-spacing: 0px; text-transform: none; white-space: nowrap; opacity: 0.8; pointer-events: none; }
+.museum #chapter-rail a[data-milestone] .timeline-label, .museum #chapter-rail a[aria-current] .timeline-label { display: block; }
+.museum #chapter-rail a[data-milestone]:not([aria-current]) .timeline-label { display: block; opacity: 0.8; }
+.museum #chapter-rail a[aria-current] .timeline-label { opacity: 1; color: rgb(240, 240, 219); }
+.museum #chapter-rail a:focus-visible { outline: rgb(212, 220, 169) solid 1px; outline-offset: -2px; border-radius: 3px; }
+.reflection-orbits-clip { position: absolute; inset: 0px; overflow: clip; pointer-events: none; z-index: 0; }
+@media (max-height: 650px) {
+.museum #chapter-rail a .timeline-label { top: 0px; font-size: 9px; }
+}
+
+/* Bright footage still needs readable route labels. Keep the glass, tint the surface. */
+body.museum[data-theme]:has(:is(.film-chapter,.narrative-chapter,.museum-arrival).is-active) #chapter-rail { background:#14251aad;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px); }

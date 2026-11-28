@@ -1,0 +1,9 @@
+# One dot per page, a fresh start on return
+
+28 November 2026. Same-build maintenance under the established creative direction. The user reports that the bottom Cosmos-to-Belonging route does not match the pages, asks for dots in between, and wants pages to return to their first position when navigating back or to the beginning.
+
+Retain the existing museum, media, typography, palette, glass navigation, chosen wish and fourteen-room sequence. Source route labels from the actual chapter elements. Show a usable dot for every room in DOM order, retain restrained major labels on wide screens and show the exact current page label on compact screens. Point Belonging at the community invitation rather than the wish room. The fill and active dot must share the same fourteen-page coordinate system; local film progress must not shift the route into the next page.
+
+On chapter entry, reset its native vertical scroller, folded reading and ephemeral scene state. Also restart the current chapter when explicitly selected again. Cancel local smooth scrolling and outstanding animation/seek callbacks so old selected dishes, film captions or regional views cannot reappear. Preserve the visitor's chosen wish and preserve local progress on resize or tab visibility changes; those are not navigation. Scope the shared Earth's science-note fade to the actual equinox transition, so an old notes position cannot hide the opening globe.
+
+Verify all fourteen links, intermediate dots, active labels/fill geometry, forward/back navigation, same-page selection, brand/begin-again links, browser Back, native horizontal movement, repeated resets of every scroll-driven room, ordinary reading, reduced motion, resize and wish preservation. Inspect desktop, compact, phone and landscape pixels and the actual delivery package. No generation, publication or independent fingerprint novelty claim.

@@ -1,0 +1,208 @@
+:root { --visible-height: 100dvh; --footer-bar-height: 50px; }
+.museum #exhibition, .museum .frame-scroll { height: var(--visible-height); max-height: var(--visible-height); }
+.museum .frame-scroll { min-width: 0px; }
+.museum .film-stage, .museum .narrative-stage { height: var(--visible-height); min-height: 0px; }
+.museum .film-track, .museum .narrative-track { height: var(--visible-height); }
+.museum .film-ready:not(.film-still) .film-track { height: calc(var(--visible-height) + var(--film-travel)); }
+.museum .narrative-ready:not(.narrative-quiet) .narrative-track { height: calc(var(--visible-height) + var(--story-travel)); }
+.museum .museum-scene-ready:not(.museum-scene-static) .museum-track { height: calc(var(--visible-height) + var(--museum-travel)); }
+.museum .equinox-ready:not(.equinox-static) .equinox-track { height: calc(var(--visible-height) - var(--journey-footer) + var(--equinox-travel)); }
+.museum .equinox-ready:not(.equinox-static) .equinox-scene { height: calc(var(--visible-height) - var(--journey-header) - var(--journey-footer)); min-height: 0px; }
+.museum .frame-scroll > .chapter-inner { min-height: calc(var(--visible-height) - var(--journey-header) - var(--journey-footer) - 48px); }
+.museum .exhibition-footer { top: calc(var(--visible-height) - var(--footer-bar-height)); bottom: auto; height: var(--footer-bar-height); }
+.museum #chapter-rail { top: calc(var(--visible-height) - var(--journey-footer)); bottom: auto; height: calc(var(--journey-footer) - var(--footer-bar-height)); }
+.museum #chapter-rail a[data-milestone] { height: 100%; }
+.museum #chapter-rail::before, .museum #chapter-rail .timeline-fill { top: calc(100% - 10px); }
+.museum #chapter-rail a::after { top: calc(100% - 13px); }
+.museum #chapter-rail a[aria-current]::after, .museum #chapter-rail a[data-route-current]::after { top: calc(100% - 14px); }
+.museum #current-title { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: calc(-170px + 100vw); }
+.museum .footer-current { min-width: 0px; }
+.museum .chapter-menu { max-height: calc(var(--visible-height) - 32px); overflow: auto; }
+.museum .chapter-menu :is(h2, .menu-note) { text-wrap: balance; }
+.museum .museum-cosmos .museum-track, .museum .museum-arrival .museum-track { padding: 0px; }
+.museum .museum-cosmos .cosmos-scene { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); grid-template-rows: minmax(0px, 1fr) auto; gap: 20px 5%; top: 0px; height: var(--visible-height); min-height: 0px; padding: calc(var(--journey-header) + clamp(16px,3vh,36px)) var(--story-gutter) calc(var(--journey-footer) + 22px); }
+.museum .cosmos-copy { grid-area: 1 / 1; width: 100%; max-width: none; padding: 0px; min-width: 0px; align-self: center; }
+.museum .cosmos-copy h1 { font-size: clamp(32px, min(6.3vw, 10vh), 100px); line-height: 1.1; margin: clamp(10px, 2vh, 22px) 0px; }
+.museum .cosmos-copy .museum-lead { font-size: clamp(12px, 1.2vw, 16px); line-height: 1.7; }
+.museum .cosmos-copy .museum-link { margin-top: clamp(10px, 2vh, 22px); }
+.hero-globe-slot { grid-area: 1 / 2 / 3; align-self: stretch; min-width: 0px; min-height: 0px; pointer-events: none; }
+.museum .cosmos-earth { width: var(--hero-earth-size,min(36vw,56vh)); height: auto; left: var(--hero-earth-x,74%); top: var(--hero-earth-y,48%); translate: -50%; }
+.museum .cosmos-footnote { position: relative; inset: auto; grid-area: 2 / 1; display: block; min-width: 0px; z-index: 7; }
+.equinox-countdown { position: relative; width: min(100%, 370px); padding: 14px 0px 0px; border-top: 1px solid rgba(203, 213, 168, 0.286); color: rgb(233, 237, 218); }
+.countdown-title { font: 400 11px/1.5 var(--sans); color: rgb(200, 211, 177); letter-spacing: 0.025em; margin-bottom: 8px; }
+.countdown-numbers { display: flex; align-items: center; gap: 24px; font-variant-numeric: tabular-nums; }
+.countdown-numbers[hidden] { display: none; }
+.countdown-days { display: flex; align-items: baseline; gap: 9px; }
+.countdown-days strong { font-size: 42px; font-weight: 400; line-height: 1; letter-spacing: -0.065em; }
+.countdown-days > span { font-size: 11px; color: rgb(203, 213, 181); }
+.countdown-clock > div { display: flex; align-items: baseline; gap: 7px; font-size: 24px; line-height: 1.2; letter-spacing: -0.04em; }
+.countdown-clock i { font-style: normal; font-size: 16px; color: rgb(174, 191, 145); }
+.countdown-clock small { display: block; font-size: 8px; color: rgb(193, 206, 172); letter-spacing: 0.04em; margin-top: 5px; }
+.countdown-date { font-size: 9px; color: rgb(193, 206, 172); margin-top: 9px; letter-spacing: 0.02em; }
+.countdown-orbit { position: absolute; right: -18px; top: -22px; width: 120px; height: 120px; color: rgb(212, 220, 174); stroke: currentcolor; stroke-width: 0.65; opacity: 0.24; pointer-events: none; }
+.countdown-sun { transform-origin: 100px 100px; transform: rotate(var(--clock-turn,0deg)); transition: transform 0.45s linear; }
+.equinox-countdown[data-arrived] .countdown-title { color: rgb(241, 242, 220); font-size: 17px; }
+.equinox-countdown[data-arrived] .countdown-numbers { display: none; }
+html[data-motion="reduced"] .countdown-sun { transform: none; transition: none; }
+.museum .museum-arrival .arrival-scene { top: 0px; display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); gap: 5%; height: var(--visible-height); min-height: 0px; padding: calc(var(--journey-header) + 24px) var(--story-gutter) calc(var(--journey-footer) + 40px); align-items: center; }
+.museum .arrival-copy { grid-area: 1 / 1; max-width: none; padding: 0px; min-width: 0px; }
+.museum .museum-arrival[data-arrival-paper] .arrival-copy { color: rgb(239, 239, 223); }
+.arrival-globe-slot { grid-area: 1 / 2; align-self: stretch; min-width: 0px; min-height: 0px; pointer-events: none; }
+.museum .arrival-earth { width: var(--arrival-earth-size,min(30vw,40vh)); height: auto; left: var(--arrival-earth-x,73%); top: var(--arrival-earth-y,48%); translate: -50%; }
+.museum .arrival-copy h2 { font-size: clamp(32px, min(4.7vw, 8.5vh), 70px); line-height: 1.12; margin: 16px 0px; max-width: 13ch; }
+.museum .arrival-copy .museum-lead { min-height: 0px; font-size: clamp(12px, 1.2vw, 16px); line-height: 1.7; max-width: 35ch; }
+.museum .arrival-copy .museum-link { margin-top: 12px; }
+.museum .arrival-film-caption { bottom: calc(var(--journey-footer) + 13px); max-width: 36ch; font-size: 10px; }
+.museum .arrival-context { font-size: 11px; margin-top: 14px; }
+.museum .film-caption h3, .museum .narrative-caption h3 { font-size: clamp(28px, min(3.5vw, 6.3vh), 55px); }
+.museum .film-caption .film-body, .museum .narrative-caption .narrative-body { font-size: clamp(11px, min(1.25vw, 2.3vh), 14px); }
+.museum .chapter-copy h2, .museum .ritual-heading h2 { font-size: clamp(34px, min(5.7vw, 9vh), 88px); }
+.museum .collection-layout, .museum .split-layout, .museum .creator-layout { min-width: 0px; }
+.museum .chapter-copy, .museum .community-visual { min-width: 0px; }
+.museum .community-values { grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
+.museum .community-values strong { overflow-wrap: anywhere; }
+.museum .film-reading-heading h2 { font-size: clamp(30px, 4.3vw, 66px); }
+.museum #exhibition .preparation-stage { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); gap: 6%; min-height: 0px; padding: calc(var(--journey-header) + 24px) 6% calc(var(--journey-footer) + 24px); align-items: center; height: var(--visible-height) !important; }
+.museum .preparation-content { grid-area: 1 / 1; min-width: 0px; }
+.museum .preparation-stage h2 { font-size: clamp(30px, min(6vw, 9vh), 84px); margin: 12px 0px 16px; }
+.museum .preparation-content p:not(.preparation-kicker) { font-size: clamp(12px, min(1.3vw, 2.3vh), 16px); line-height: 1.65; }
+.museum .preparation-action { margin-top: 10px; }
+.museum .preparation-home .preparation-visual { position: relative; inset: auto; grid-area: 1 / 2; align-self: stretch; width: 100%; height: auto; min-height: 0px; margin: 0px; z-index: 0; }
+@media (max-width: 900px) {
+.museum .community-values { grid-template-columns: 1fr; }
+.museum .community-values > div { grid-template-columns: minmax(0px, 110px) minmax(0px, 1fr); min-width: 0px; }
+.museum .cosmos-copy .museum-intro { font-size: 11px; }
+.museum .equinox-copy h2 { font-size: clamp(27px, 4.3vw, 42px); }
+.museum .equinox-narrative p { font-size: clamp(12px, 2vw, 16px); }
+.museum .equinox-narrative h3 { font-size: clamp(18px, 3vw, 24px); }
+.museum .film-chapter .film-caption h3, .museum .narrative-chapter .narrative-caption h3 { font-size: clamp(26px, min(8.5vw, 5.5vh), 38px); }
+.museum .film-chapter .film-caption .film-body, .museum .narrative-chapter .narrative-caption .narrative-body { font-size: clamp(11px, 1.8vh, 13px); }
+.museum .film-caption .film-deck { display: none; }
+.museum .chapter-menu nav { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) and (orientation: portrait) {
+.museum #exhibition .preparation-stage { grid-template-columns: minmax(0px, 1fr); grid-template-rows: auto minmax(0px, 1fr); gap: 14px; align-items: start; padding: calc(var(--journey-header) + 18px) 6% calc(var(--journey-footer) + 18px); }
+.museum .preparation-home .preparation-visual { grid-area: 2 / 1; }
+.museum .preparation-kicker { font-size: 11px; }
+.museum .preparation-stage h2 { font-size: clamp(30px, min(10vw, 7vh), 48px); }
+.museum .preparation-content p:not(.preparation-kicker) { font-size: 12px; line-height: 1.6; }
+.museum .preparation-action { font-size: 11px; margin-top: 4px; }
+.museum .museum-cosmos .cosmos-scene { grid-template-columns: minmax(0px, 1fr); grid-template-rows: auto minmax(0px, 1fr) auto; gap: 10px; padding: calc(var(--journey-header) + 18px) 6% calc(var(--journey-footer) + 16px); }
+.museum .cosmos-copy { grid-row: 1; align-self: start; }
+.hero-globe-slot { grid-area: 2 / 1; }
+.museum .cosmos-footnote { grid-area: 3 / 1; }
+.museum .cosmos-copy h1 { font-size: clamp(30px, min(10vw, 8vh), 58px); margin: 12px 0px; }
+.museum .cosmos-copy .museum-lead { font-size: 12px; line-height: 1.6; }
+.museum .cosmos-copy .museum-link { margin-top: 10px; font-size: 11px; }
+.equinox-countdown { width: 100%; padding-top: 11px; }
+.countdown-title { font-size: 10px; margin-bottom: 6px; }
+.countdown-days strong { font-size: 32px; }
+.countdown-days > span { font-size: 10px; }
+.countdown-clock > div { font-size: 21px; }
+.countdown-numbers { gap: 22px; }
+.countdown-date { font-size: 9px; margin-top: 7px; }
+.countdown-orbit { width: 98px; height: 98px; top: -14px; right: 0px; }
+.museum .museum-arrival .arrival-scene { grid-template-columns: minmax(0px, 1fr); grid-template-rows: auto minmax(0px, 1fr); gap: 12px; align-items: start; padding: calc(var(--journey-header) + 18px) 6% calc(var(--journey-footer) + 44px); }
+.museum .arrival-copy { grid-area: 1 / 1; }
+.arrival-globe-slot { grid-area: 2 / 1; }
+.museum .arrival-copy h2 { font-size: clamp(30px, min(10vw, 7vh), 43px); margin: 12px 0px; max-width: 14ch; }
+.museum .arrival-copy .museum-intro { font-size: 11px; }
+.museum .arrival-copy .museum-lead { font-size: 12px; }
+.museum .arrival-copy .museum-link { margin-top: 8px; }
+.museum .arrival-context { display: none; }
+.museum .arrival-reading-ground { height: 52%; }
+.museum .arrival-film-caption { font-size: 9px; max-width: 38ch; }
+.museum .chapter-copy h2, .museum .ritual-heading h2 { font-size: clamp(32px, 9.7vw, 54px); }
+}
+@media (max-height: 650px) {
+:root { --journey-header: 56px; --journey-footer: 82px; --footer-bar-height: 44px; }
+.museum .site-header { height: var(--journey-header); }
+.museum .brand { font-size: 13px; }
+.museum .brand small { display: none; }
+.museum .brand-symbol { height: 30px; }
+.museum .edition, .museum .journey-instruction { display: none; }
+.museum #chapter-rail .timeline-label { font-size: 8px; }
+.museum #current-title { font-size: 10px; }
+.museum .footer-controls button { min-height: 40px; height: 40px; }
+.museum .cosmos-copy h1 { margin: 9px 0px; }
+.museum .cosmos-copy .museum-link { margin-top: 6px; }
+.countdown-title { margin-bottom: 4px; }
+.countdown-days strong { font-size: 29px; }
+.countdown-clock > div { font-size: 19px; }
+.countdown-date { margin-top: 6px; }
+.museum .film-chapter .film-caption, .museum .narrative-chapter .narrative-stage .narrative-caption { bottom: calc(var(--journey-footer) + 42px); }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+:root { --journey-header: 50px; --journey-footer: 76px; --footer-bar-height: 44px; }
+.museum #exhibition .preparation-stage { grid-template-columns: minmax(0px, 1.3fr) minmax(0px, 1fr); gap: 4%; padding: calc(var(--journey-header) + 8px) 5% calc(var(--journey-footer) + 8px); }
+.museum .preparation-kicker { display: none; }
+.museum .preparation-stage h2 { font-size: 24px; line-height: 1.05; margin: 0px 0px 10px; }
+.museum .preparation-content p:not(.preparation-kicker) { font-size: 11px; line-height: 1.45; max-width: none; }
+.museum .preparation-action { min-height: 32px; margin-top: 4px; font-size: 10px; }
+.museum .museum-cosmos .cosmos-scene { grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); grid-template-rows: minmax(0px, 1fr) auto; padding: calc(var(--journey-header) + 10px) 5% calc(var(--journey-footer) + 10px); gap: 8px 6%; }
+.museum .cosmos-copy { grid-area: 1 / 1 / 3; }
+.hero-globe-slot { grid-area: 1 / 2; }
+.museum .cosmos-footnote { grid-area: 2 / 2; }
+.museum .cosmos-copy h1 { font-size: clamp(25px, min(5vw, 8vh), 40px); margin: 7px 0px; }
+.museum .cosmos-copy .museum-intro { font-size: 9px; }
+.museum .cosmos-copy .museum-lead { font-size: 11px; line-height: 1.45; }
+.museum .cosmos-copy .museum-link { min-height: 36px; font-size: 10px; padding-bottom: 5px; margin-top: 4px; }
+.equinox-countdown { padding-top: 7px; }
+.countdown-title { font-size: 9px; }
+.countdown-days strong { font-size: 26px; }
+.countdown-clock > div { font-size: 18px; }
+.countdown-clock small { font-size: 7px; margin-top: 2px; }
+.countdown-numbers { gap: 14px; }
+.countdown-date { font-size: 8px; margin-top: 4px; }
+.countdown-orbit { width: 70px; height: 70px; top: -10px; right: 0px; }
+.museum .museum-arrival .arrival-scene { padding: calc(var(--journey-header) + 12px) 5% calc(var(--journey-footer) + 25px); }
+.museum .arrival-copy h2 { font-size: clamp(25px, 7vh, 36px); margin: 8px 0px; max-width: none; }
+.museum .arrival-copy .museum-intro { font-size: 9px; }
+.museum .arrival-copy .museum-lead { font-size: 11px; line-height: 1.5; }
+.museum .arrival-copy .museum-link { min-height: 36px; font-size: 10px; margin-top: 2px; }
+.museum .arrival-context { display: none; }
+.museum .arrival-film-caption { font-size: 8px; bottom: calc(var(--journey-footer) + 8px); }
+.museum .equinox-ready:not(.equinox-static) .equinox-scene { grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0px, 1fr) auto; gap: 0px 4%; padding: 8px 5%; }
+.museum .equinox-copy { grid-area: 1 / 1; }
+.museum .equinox-copy .museum-intro { font-size: 9px; margin-bottom: 4px; }
+.museum .equinox-copy h2 { font-size: 24px; margin: 3px 0px 6px; }
+.museum .equinox-copy h2 .equinox-name { font-size: 13px; }
+.museum .equinox-narrative { min-height: 85px; }
+.museum .equinox-narrative h3 { font-size: 14px; margin-bottom: 5px; }
+.museum .equinox-narrative p { font-size: 11px; line-height: 1.4; }
+.museum .armillary-figure { grid-area: 1 / 2 / 3; }
+.museum .armillary-world:not(.shared-celestial-world), .museum .armillary-anchor { width: min(36vw, 46vh); }
+.museum .armillary-figure figcaption, .museum .equinox-readout { font-size: 8px; }
+.museum .equinox-timeline { grid-area: 2 / 1; }
+.museum .film-chapter .film-caption, .museum .narrative-chapter .narrative-stage .narrative-caption { bottom: calc(var(--journey-footer) + 35px); width: 46%; max-width: 370px; }
+.museum .film-instruments .film-caption { left: auto; right: 5%; }
+.museum .film-chapter .film-caption h3, .museum .narrative-chapter .narrative-caption h3 { font-size: clamp(24px, 6.5vh, 32px); margin-bottom: 4px; }
+.museum .film-caption :is(.film-body, .film-persian, .film-deck, .film-sound-credit), .museum .narrative-caption :is(.narrative-body, .narrative-persian) { display: none; }
+.museum #fire-father h3 { font-size: clamp(27px, 8vh, 36px); }
+.museum .film-masthead, .museum .narrative-masthead { top: calc(var(--journey-header) + 4px); }
+.museum .scene-caption-scrim { height: 55%; }
+.museum .chapter-menu { padding: 20px 28px; }
+.museum .chapter-menu h2 { font-size: 32px; margin: 12px 0px; }
+}
+@media (max-height: 420px) and (orientation: landscape) {
+.museum .arrival-copy .museum-lead { display: none; }
+.museum .equinox-copy h2 { font-size: 22px; }
+.museum .equinox-copy h2 .equinox-name { font-size: 11px; line-height: 1.5; }
+.museum .equinox-narrative { min-height: 72px; }
+}
+@media (max-width: 360px) and (max-height: 650px) and (orientation: portrait) {
+.museum .cosmos-copy h1 { font-size: 30px; }
+.museum .cosmos-copy .museum-lead { line-height: 1.45; }
+.museum .cosmos-copy .museum-link { min-height: 36px; padding-bottom: 6px; }
+.equinox-countdown { padding-top: 8px; }
+.countdown-clock small { margin-top: 2px; }
+}
+@media (max-width: 700px) and (orientation: portrait) {
+.museum .preparation-home .home-blossom { width: 85%; right: -14%; bottom: -18%; }
+}
+
+/* The arrival alone owns this landscape-film state. */
+.museum #earth-descent.has-video .arrival-landscape .story-video { opacity:1; }
+.museum #earth-descent.has-video .arrival-landscape .arrival-poster { opacity:0; }
+
+@media(min-width:901px) { .museum .arrival-reading-ground { mask-image:linear-gradient(90deg,#000 74%,transparent); -webkit-mask-image:linear-gradient(90deg,#000 74%,transparent); } }

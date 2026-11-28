@@ -1,0 +1,11 @@
+# Progress ornament and delivery cleanup
+
+28 November 2026. The user likes the heritage chapter's right-side linework and asks for more creative forms that show local page progress, followed by unused-file/code removal and final scroll/function/bug verification.
+
+Use the existing museum interview and grammar. Keep the fourteen-room route, source media, arrival peak and chosen-wish ending. This is same-build maintenance. Extend the existing fine-line language with chapter-specific forms: a growing boteh in Home, apple/water contours at the table, rising flame in Fire, vibrating string geometry in Music, a wheat form for Food, a seasonal sprig for Rituals, a geometric star for Discover and paired boteh for Belonging. Heritage retains its existing arch. The three celestial scenes, wish studio and held closing already have their own substantial visual grammar.
+
+Progress must come from decoded film time, the food selection, the ritual thread or actual local reading travel. No decorative idle loop, fake page timing, counters or new buttons. On small screens keep linework at the edge, away from captions, controls and the semantic reading column. Reduced motion responds directly to useful input without independent animation. Ornaments remain decorative and pointer-transparent.
+
+Audit the dependency graph before deletion. Preserve user originals in Videos, current authoring tools, skills, source metadata and current verification evidence. Remove superseded runtime assets, archived Spline/Haft-Seen controllers and their obsolete-only tests, one-off migration scripts and disposable prior QA files once the current tests replace them. Record exact paths and sizes. Prune only resolved workspace paths; never delete .git or the user's skill/configuration files. Package only current runtime dependencies, then validate the actual package.
+
+Final acceptance: all fourteen room links and labels, forward/back/reset navigation, vertical scrolling and scene reversal, keyboard controls, useful links, food click/drag/touch, music opt-in audio, wish selection/signature/download/clipboard fallback, countdown, ritual progression, desktop/phone/short layouts, reduced motion, missing media and no-JavaScript reading. Do not send messages, invoke native sharing or deploy. Browser emulation is not a physical phone certification.

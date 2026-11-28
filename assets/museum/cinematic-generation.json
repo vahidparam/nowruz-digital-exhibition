@@ -1,0 +1,11 @@
+{
+  "tool": "Built-in ImageGen",
+  "date": "2026-11-19",
+  "assets": [
+    {
+      "asset": "haft-seen-portrait.webp",
+      "prompt": "Use case: photorealistic-natural. Create a full-screen PORTRAIT 9:16 photographic Haft-Seen table for a cinematic Nowruz cultural exhibition. One intact overhead photograph, seven real symbolic objects together on warm ivory linen over wood, understated old ceramic bowls and Persian hospitality, warm natural spring light from upper right. Include exactly: a bowl of living wheatgrass sprouts (Sabzeh), a small bowl of glossy brown wheat pudding (Samanu), one red apple (Seeb), a small bowl of dry tan-brown oleaster fruit (Senjed, NOT dates), one garlic bulb (Sir), a delicate small glass carafe of amber vinegar (Serkeh), a bowl of dark red ground sumac (Somaq). Arrange all seven in the UPPER 65 percent of the portrait image, within the CENTRAL 60 percent of its width so no item will be cropped in a tall phone crop. Sprouts at centre upper third; pudding upper left, apple upper right; oleaster middle left, vinegar middle right; garlic lower left, sumac lower right. Lower 35 percent is bare beautifully textured linen for real webpage copy, no objects there. The table surface reaches all image edges. No hands, people, flowers, coins, fish, eggs, mirrors, labels, lettering, logo or borders. Tangible photographic materials, no 3D toy appearance, no collage, no individual cutouts.",
+      "original": "C:/Users/suuser/.codex/generated_images/01a1eb20-9521-75a0-a261-495e96ab2b00/exec-db1ea699-912d-4766-8f27-f6f0791c710d.png"
+    }
+  ]
+}

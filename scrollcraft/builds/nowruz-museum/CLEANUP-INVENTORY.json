@@ -1,0 +1,977 @@
+{
+  "removedFiles": [
+    {
+      "path": "assets/content.js",
+      "bytes": 8653,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/haft-seen.css",
+      "bytes": 11622,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/haft-seen.js",
+      "bytes": 12442,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/docs/screenshots/.gitkeep",
+      "bytes": 0,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/icons/.gitkeep",
+      "bytes": 0,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/.gitkeep",
+      "bytes": 0,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen-table.png",
+      "bytes": 1463537,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen-table.webp",
+      "bytes": 75076,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-sabzeh.png",
+      "bytes": 2884665,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-sabzeh.webp",
+      "bytes": 78974,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-samanu.png",
+      "bytes": 2180471,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-samanu.webp",
+      "bytes": 39564,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-seeb.png",
+      "bytes": 2464200,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-seeb.webp",
+      "bytes": 42084,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-senjed.png",
+      "bytes": 2727789,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-senjed.webp",
+      "bytes": 48322,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-serkeh.png",
+      "bytes": 2474834,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-serkeh.webp",
+      "bytes": 38640,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-sir.png",
+      "bytes": 2713684,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-sir.webp",
+      "bytes": 40476,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-sumac.png",
+      "bytes": 2854234,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haftseen-sumac.webp",
+      "bytes": 54648,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-city-mobile.webp",
+      "bytes": 34776,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-city.webp",
+      "bytes": 90806,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-fire-mobile.webp",
+      "bytes": 45438,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-fire.webp",
+      "bytes": 97272,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-orbit-mobile.webp",
+      "bytes": 35204,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-orbit.webp",
+      "bytes": 74414,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-table-mobile.webp",
+      "bytes": 102536,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/nowruz-table.webp",
+      "bytes": 388476,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/sabanci-universitesi7740.jpg",
+      "bytes": 22499,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/tar.jpg",
+      "bytes": 90071,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/video-orbit-poster.webp",
+      "bytes": 27836,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/video-table-poster.webp",
+      "bytes": 61826,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/generation.json",
+      "bytes": 8124,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/sabzeh.webp",
+      "bytes": 149278,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/samanu.webp",
+      "bytes": 77218,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/seeb.webp",
+      "bytes": 133716,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/senjed.webp",
+      "bytes": 104412,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/serkeh.webp",
+      "bytes": 81980,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/sir.webp",
+      "bytes": 87902,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/somaq.webp",
+      "bytes": 117338,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/img/haft-seen/table.webp",
+      "bytes": 197810,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/chaharshanbe-fire.webp",
+      "bytes": 65292,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/chaharshanbe-home.webp",
+      "bytes": 57542,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/chaharshanbe-leap.webp",
+      "bytes": 62350,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/chaharshanbe-scroll.mp4",
+      "bytes": 10788369,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/chaharshanbe-together.webp",
+      "bytes": 64562,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-closing.webp",
+      "bytes": 73926,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-overview.webp",
+      "bytes": 47524,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-sabzeh.webp",
+      "bytes": 70642,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-samanu.webp",
+      "bytes": 58314,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-scroll.mp4",
+      "bytes": 11308924,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-seeb.webp",
+      "bytes": 122514,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-senjed.webp",
+      "bytes": 58502,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-serkeh.webp",
+      "bytes": 64076,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-sir.webp",
+      "bytes": 52342,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/haft-seen-somaq.webp",
+      "bytes": 65506,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/orbit-poster.webp",
+      "bytes": 18424,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/orbit.mp4",
+      "bytes": 2188692,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/rug-border.webp",
+      "bytes": 337580,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/rug-motifs.webp",
+      "bytes": 338074,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/rug-return.webp",
+      "bytes": 395502,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/table-poster.webp",
+      "bytes": 43436,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/table.mp4",
+      "bytes": 2701500,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/heritage/light.webp",
+      "bytes": 201586,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/story/bowl-approach.webp",
+      "bytes": 180312,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/story/family.webp",
+      "bytes": 143844,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/story/impact.webp",
+      "bytes": 93166,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/story/leap.webp",
+      "bytes": 224882,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/media/story/woman.webp",
+      "bytes": 204808,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/cloud-front.webp",
+      "bytes": 175576,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/cloud-rear.webp",
+      "bytes": 295604,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/fire-courtyard.webp",
+      "bytes": 358766,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/fire-flame.webp",
+      "bytes": 165446,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/fire-jumper-a.webp",
+      "bytes": 124900,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/fire-jumper-b.webp",
+      "bytes": 113788,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/generation.json",
+      "bytes": 2160,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/living-generation.json",
+      "bytes": 5653,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/persian-tar.webp",
+      "bytes": 208940,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/refinement-generation.json",
+      "bytes": 1689,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/sabzi-polo.webp",
+      "bytes": 422048,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/tar-back.webp",
+      "bytes": 98000,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/museum/tar-front.webp",
+      "bytes": 93522,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/spline/haftseen-embed.js",
+      "bytes": 3106,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/spline/haftseen-motion.html",
+      "bytes": 4141,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/spline/haftseen-pose.js",
+      "bytes": 1844,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "assets/spline/haftseen-scene.json",
+      "bytes": 892,
+      "reason": "Not reachable from the current HTML, CSS or runtime assets"
+    },
+    {
+      "path": "tests/haft-seen-motion.test.cjs",
+      "bytes": 1435,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "tests/spline-table.test.cjs",
+      "bytes": 4847,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "scripts/upgrade-narrative.py",
+      "bytes": 11772,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "scripts/refine-celadon.py",
+      "bytes": 7359,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "scripts/prepare-museum-media.py",
+      "bytes": 1838,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "scripts/spline/build-table-document.py",
+      "bytes": 2613,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "scripts/spline/haftseen-finish.js",
+      "bytes": 1650,
+      "reason": "Superseded migration or archived-only controller test"
+    },
+    {
+      "path": "scripts/spline/RESUME.md",
+      "bytes": 2672,
+      "reason": "Superseded migration or archived-only controller test"
+    }
+  ],
+  "retained": "Original Videos, active source metadata, authoring tools, skills, current test tooling and design history.",
+  "deletedBytes": 54385299,
+  "obsoleteQaEntries": [
+    {
+      "path": "carry-wish",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "depth-audit",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-input",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-input-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-orbit",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-orbit-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-orbit-packaged",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-orbit-wide",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-photography",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-photography-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "forest",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "full-page",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "heritage",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "heritage-browser",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "heritage-fallback",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "navigation-reset",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "navigation-reset-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "navigation-reset-package",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "new-films",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "nov26",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "nov27",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "nowruz-signature",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "nowruz-signature-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "reference-prompt-review",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "responsive-clock",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "responsive-clock-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "responsive-clock-release",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "responsive-clock-verified",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "ritual-timeline",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "ritual-timeline-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "ritual-timeline-packaged",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "signature-titles-package",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table1",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "timeline-titles",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "timeline-titles-final",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "wish-persian",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "apply-depth-audit.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "apply-forest.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "apply-immersive.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "apply-responsive-clock.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "audit-reading.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "before-27.png",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "before-horizontal-exhibition.js",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "before-horizontal-index.html",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "check-clock-fallbacks.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "check-wish-persian.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "check-wish.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "current-assets.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "debug-community.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "debug-last.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "debug-viewport.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "debug-wish-overflow.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "depth-fallback.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "descent-0.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "descent-2.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "descent-4.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "descent-6.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "descent-9.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "fallback-celadon.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "final-celadon.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "final-depth-audit.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "final-forest.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "final-wish-persian.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "fire-jump-contact.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "food-generated-contact.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "full-motion.html",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "full-page-package.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "haft-seen-assets.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "heritage-section.html",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "inspect-celadon.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "integrate-film-chapters.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "last-celadon.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "make-motion-preview.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "museum-cutouts.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "museum-film-contact.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "orbit-0.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "orbit-2.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "orbit-4.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "orbit-6.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "orbit-9.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "orbit-package-interactions.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "playlist-section.html",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "preserved-interactions.js",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "preview-check.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "refine-scenes.py",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "ritual-assets.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "rug-contact.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "rug-ends.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table-0.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table-2.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table-4.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table-6.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table-9.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "table-sequence.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-celadon.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-depth-audit.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-input-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-input.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-orbit-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-orbit-packaged.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-orbit-wide.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-orbit.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-photography-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-food-photography.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-forest.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-full-page.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-navigation-reset-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-navigation-reset-package.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-navigation-reset.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-nowruz-signature-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-nowruz-signature.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-responsive-clock-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-responsive-clock-release.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-responsive-clock-verified.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-responsive-clock.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-ritual-timeline-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-ritual-timeline-packaged.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-ritual-timeline.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-signature-titles-package.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-timeline-titles-final.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "verify-timeline-titles.cjs",
+      "reason": "Superseded QA fixture, helper or preview"
+    },
+    {
+      "path": "video-contact-sheet.jpg",
+      "reason": "Superseded QA fixture, helper or preview"
+    }
+  ],
+  "cssSelectorsRemoved": 1074
+}

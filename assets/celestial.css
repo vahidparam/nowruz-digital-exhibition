@@ -1,0 +1,24 @@
+:root { --sky-night: #080e18; --sky-ink: #fbf2e1; --sky-muted: #b8c3d0; --sky-gold: #f3c288; --sky-rule: rgb(208 222 240 / 19%); --sky-gutter: clamp(24px, 7.2vw, 142px); }
+body[data-theme="night"] .site-header { color: var(--sky-ink); background: linear-gradient(rgb(8, 14, 24) 0%, rgba(8, 14, 24, 0.8) 56%, rgba(8, 14, 24, 0)); }
+body[data-theme="night"] .edition { display: none; }
+body[data-theme="night"] .brand-symbol { color: var(--sky-gold); }
+body[data-theme="night"] .exhibition-footer { background: rgb(9, 15, 26); color: var(--sky-ink); border-color: var(--sky-rule); }
+body[data-theme="night"] .footer-credit, body[data-theme="night"] .footer-divider { color: var(--sky-muted); }
+body[data-theme="night"] .footer-credit a { color: var(--sky-ink); }
+body[data-theme="night"] .footer-controls button { border-color: var(--sky-rule); }
+body[data-theme="night"] .reading-progress, body[data-theme="night"] .chapter-rail a[aria-current]::after { background: var(--sky-gold); }
+body[data-theme="night"] .chapter-rail a:not([aria-current])::after { background: rgba(184, 196, 208, 0.392); }
+.chapter[data-celestial] { display: block; min-height: 0px; padding: 0px; overflow: visible; border: 0px; color: var(--sky-ink); background: var(--sky-night); }
+.sky-stage { display: grid; position: relative; isolation: isolate; min-height: 100svh; padding: 120px var(--sky-gutter) 112px; align-items: center; }
+.sky-stage h1 em, .sky-stage h2 em { color: var(--sky-gold); }
+.sky-notes { position: relative; padding: 0 var(--sky-gutter); color: var(--sky-ink); background: var(--sky-night); border-top: 1px solid var(--sky-rule); }
+.sky-notes summary { padding-block: 22px; color: var(--sky-gold); cursor: pointer; font-size: 13px; font-weight: 550; }
+.sky-notes-content { max-width: 67ch; padding-bottom: 28px; color: var(--sky-muted); }
+.sky-notes-content p + p { margin-top: 10px; }
+.sky-notes-content a { text-decoration: underline; text-underline-offset: 0.18em; }
+@media (min-width: 850px) and (min-height: 680px) {
+.js body:not(.motion-paused) .sky-stage { position: sticky; top: 0px; height: 100svh; }
+}
+@media (max-width: 700px) {
+.sky-stage { padding-inline: max(24px, 6.5vw); }
+}

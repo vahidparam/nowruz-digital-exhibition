@@ -1,0 +1,80 @@
+[
+  {
+    "name": "courtyard",
+    "source": "Apple_falling_in_courtyard_af98ef3d_1080p.mp4",
+    "sha256": "85834bb5023a019f612a795317087396a933ecfe07fae0fe6f1934f09ce65da1",
+    "delivery": "assets/media/story/courtyard.mp4",
+    "bytes": 15546315,
+    "crf": 14,
+    "posters": {
+      "courtyard": 0.125,
+      "courtyard-apple": 4.6
+    }
+  },
+  {
+    "name": "bowl",
+    "source": "Apple_falling_toward_silver_bowl_276c4bcd_1080p.mp4",
+    "sha256": "b275425fe11fcd9e63445555d443c928c6fe279064a7c2545b04d95ca67faba8",
+    "delivery": "assets/media/story/bowl.mp4",
+    "bytes": 10096699,
+    "crf": 14,
+    "posters": {
+      "bowl": 1.25
+    }
+  },
+  {
+    "name": "table",
+    "source": "Create_a_sophisticated_cinematic_journey_f4b17b9c_1080p.mp4",
+    "sha256": "325342f31061b052cad1f81cdfec514ca284a67dfe76a7120c8f673b449763d9",
+    "delivery": "assets/media/story/table.mp4",
+    "bytes": 12859014,
+    "crf": 14,
+    "posters": {
+      "seeb": 0.75,
+      "sabzeh": 1.2,
+      "samanu": 1.75,
+      "sir": 2.35,
+      "household": 3.1,
+      "somaq": 3.65,
+      "serkeh": 4.5,
+      "table-wide": 5.75
+    }
+  },
+  {
+    "name": "flame",
+    "source": "Fire_beneath_star-filled_night_sky_80f86f8d_1080p.mp4",
+    "sha256": "1431dd92dc77e7a39c0131807d89bcc55909c0d106b4894a1c361e0232390777",
+    "delivery": "assets/media/story/flame.mp4",
+    "bytes": 8312428,
+    "posters": {
+      "flame": 2.5
+    }
+  },
+  {
+    "name": "family",
+    "source": "Family_celebrating_Chaharshanbe_Ã¢â‚¬Â¦_af672376_1080p.mp4",
+    "sha256": "01ca48a7b3372ef2a64cce722e3ead4118d57afc90817857a141ce2ccfa34c15",
+    "delivery": "assets/media/story/family.mp4",
+    "bytes": 13605427,
+    "posters": {
+      "gathering": 5.75
+    }
+  },
+  {
+    "name": "jump",
+    "source": "Person_jumping_through_fire_a5601801_1080p.mp4",
+    "sha256": "ed70d60a7a784af9356d6afcec5f8283f19e6f4e0f167325fd917088132f9d96",
+    "delivery": "assets/media/story/jump.mp4",
+    "bytes": 13357786,
+    "crf": 16,
+    "gop": 4,
+    "audio": false,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration": 4.96,
+    "posters": {
+      "jump": 2.65
+    }
+  }
+]

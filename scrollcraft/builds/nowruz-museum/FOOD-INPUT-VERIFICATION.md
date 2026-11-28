@@ -1,0 +1,9 @@
+# Clickable food photographs and manual turning
+
+28 November 2026. Same fourteen-room museum; existing six food photographs. The photographs are native, named buttons with pressed state and matching information panels. No separate button strip was added. Clicking follows the nearest turn, including the first/last seam. Horizontal pointer dragging follows the hand, settles to the nearest dish and synchronizes native vertical scroll. Window pointer listeners clear the gesture when released outside the art; native pointer lock and capture are not used. Short landscape spacing was refined after a rear photograph was initially fully occluded.
+
+Source Chrome checks: 1440 x 1000 desktop, 390 x 844 touch emulation, 844 x 390 short landscape and 1440 x 1000 explicit reduced motion. Every one of six photographs was selected through an exposed rendered pixel, with matching pressed state and information. Mouse drags crossed the first/last seam both ways; release outside the art cleared the grab. Arrow keys and Enter, wheel handoff, reading return, resize preservation, chapter leave/re-entry and actual vertical touch scrolling passed. Reduced motion follows direct input and settles without animated travel. No page errors or failed asset responses were recorded.
+
+Evidence: `.qa/food-input/report.json` records desktop/phone, `.qa/food-input-final/report.json` records the corrected short-landscape/reduced checks, with screenshot strips in both folders. All 34 in-process Node tests pass, including nearest-path selection and repeated positive/negative turns. Chrome emulation is not a physical-phone test. No media was generated or replaced, and nothing was deployed.
+
+Delivery: refreshed static site and ZIP; the packaged site is checked under its actual repository subpath. See `.qa/food-input-package/report.json` for final package interaction results.

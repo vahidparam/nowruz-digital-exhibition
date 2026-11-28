@@ -22,3 +22,17 @@ build/
 # Temporary files
 *.tmp
 *.swp
+
+# Local visual QA
+.qa/
+__pycache__/
+*.pyc
+
+# Local authoring tools and original uploads (prepared media is versioned)
+/.agents/
+/Videos/
+
+# Reproducible local exhibition packages and backups
+scrollcraft/builds/*/site/
+scrollcraft/builds/*/baseline/
+scrollcraft/builds/*/*.zip

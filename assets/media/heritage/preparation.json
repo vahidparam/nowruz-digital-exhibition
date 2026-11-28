@@ -1,0 +1,22 @@
+{
+  "source": "Videos/Camera_rising_in_Persian_interior_0775ca3a_1080p.mp4",
+  "sha256": "e566b36c585da9af1dad842931ec26c45c345d0b2a016b3ca5bf26cc03bbcd46",
+  "delivery": "assets/media/heritage/architecture-scroll.mp4",
+  "bytes": 29815102,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "duration": 7,
+  "audio": false,
+  "codec": "libx264",
+  "crf": 16,
+  "keyframeInterval": 4,
+  "bFrames": 0,
+  "posterTimes": {
+    "floor": 0.08,
+    "vault": 6.8
+  },
+  "note": "Supplied illustrative footage. No real monument identification is asserted."
+}

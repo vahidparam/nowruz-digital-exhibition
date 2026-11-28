@@ -1,0 +1,25 @@
+[
+  {
+    "source": "Videos/Instruments.mp4",
+    "delivery": "assets/media/instruments-scroll.mp4",
+    "bytes": 5166492,
+    "sourceResolution": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "audio": false,
+    "codec": "libx264",
+    "crf": 16,
+    "preset": "fast",
+    "keyframeInterval": 4,
+    "crop": "crop=1280:576:0:72",
+    "posterTimes": {
+      "tar": 0.65,
+      "setar": 2.9,
+      "kamancheh": 5.1,
+      "tombak": 7.05,
+      "santur": 9.4
+    }
+  }
+]

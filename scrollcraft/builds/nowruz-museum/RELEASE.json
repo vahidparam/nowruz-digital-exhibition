@@ -1,0 +1,17 @@
+{
+  "packageFiles": 97,
+  "archiveBytes": 137857548,
+  "archiveSha256": "b03047b50d8d846b2addb7b0032631e813803c5e83a2caae2c983095e6c7a512",
+  "uniqueIds": 164,
+  "runtimeDependencies": 96,
+  "activeTests": 28,
+  "browserEvidence": [
+    "final-release",
+    "final-functions-package",
+    "final-responsive",
+    "final-polish",
+    "food-input-package",
+    "heritage-package",
+    "heritage-fallback-package"
+  ]
+}

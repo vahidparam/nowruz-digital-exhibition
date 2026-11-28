@@ -1,0 +1,15 @@
+{
+  "source": "Moving_carpet_motifs_and_patterns_ae870426_1080p.mp4",
+  "sha256": "f0a52bf9061f6798c5b76910dd16b4e199a5b335229d75999edddc439085dea7",
+  "delivery": "assets/media/rug-scroll.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "duration": 4.96,
+  "crf": 16,
+  "gop": 4,
+  "audio": false,
+  "posters": {
+    "rug-whole": 0.4
+  }
+}

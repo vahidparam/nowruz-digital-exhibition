@@ -1,0 +1,117 @@
+.opening-wish-invitation { margin-top: 16px; color: rgb(202, 213, 184); }
+.opening-wish-invitation a { display: inline-flex; gap: 9px; align-items: center; min-height: 40px; font-size: 11px; border-bottom: 1px solid rgba(201, 211, 171, 0.25); }
+.opening-wish-invitation svg { width: 18px; height: 23px; }
+.opening-wish-invitation a > span:last-child { font-size: 15px; }
+.opening-wish-invitation p { font-size: 9px; line-height: 1.7; color: rgb(187, 201, 172); margin-top: 3px; }
+.opening-wish-invitation a:hover { color: rgb(241, 242, 223); border-color: rgb(220, 229, 188); }
+.wish-heading-meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.wish-language { display: flex; align-items: center; gap: 9px; direction: ltr; color: rgb(183, 197, 169); }
+.wish-language button { font-size: 10px; min-height: 40px; padding: 5px 0px; border-bottom: 1px solid transparent; }
+.wish-language button[lang="fa"] { font-family: "Noto Sans Arabic", sans-serif; font-size: 12px; }
+.wish-language button[aria-pressed="true"] { color: rgb(241, 242, 223); border-bottom-color: rgb(208, 216, 178); }
+.wish-language[hidden] { display: none; }
+.museum #exhibit-6 .frame-scroll { top: var(--journey-header); height: calc(100% - var(--journey-header) - var(--journey-footer)); padding: 36px 8% 44px; scroll-padding-block: 24px; }
+.museum .reflection-inner.wish-layout { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(250px, 0.78fr); gap: clamp(36px, 7vw, 110px); align-items: center; max-width: 1160px; text-align: left; }
+.wish-copy { min-width: 0px; }
+.wish-kicker { font-size: 10px; letter-spacing: 0.19em; color: rgb(202, 211, 173); }
+.museum .wish-copy h2 { font-size: clamp(40px, 4.5vw, 66px); line-height: 1.14; margin: 22px 0px; }
+.museum .wish-copy h2 br { display: initial; }
+.museum .wish-copy h2 em { color: rgb(203, 213, 175); font-style: normal; }
+.wish-intro { color: rgb(206, 215, 194); font-size: 14px; line-height: 1.95; max-width: 45ch; }
+.museum .wish-copy .museum-wishes { margin: 26px 0px 0px; }
+.museum .wish-copy .museum-wishes legend { margin: 0px 0px 13px; font-size: 12px; }
+.museum .wish-copy .museum-wishes > div { justify-content: flex-start; gap: 8px; flex-wrap: wrap; }
+.museum .wish-copy .museum-wishes label { border-radius: 30px; font-size: 12px; padding: 10px 16px; gap: 8px; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.wish-copy .museum-wishes input { width: 12px; height: 12px; margin: 0px; }
+.wish-copy .museum-wishes label:focus-within { outline: rgb(212, 219, 169) solid 2px; outline-offset: 4px; }
+.wish-signature { display: block; margin-top: 23px; max-width: 310px; font-size: 11px; color: rgb(227, 232, 212); }
+.wish-signature > span { color: rgb(185, 198, 172); }
+.wish-signature input { display: block; width: 100%; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 14px; color: rgb(239, 241, 226); padding: 10px 0px; margin-top: 2px; background: transparent; border-width: 0px 0px 1px; border-style: none none solid; border-color: currentcolor currentcolor rgba(201, 211, 171, 0.4); border-image: none; border-radius: 0px; }
+.wish-signature input::placeholder { color: rgb(185, 198, 172); }
+.wish-signature input:focus-visible { outline: rgb(212, 219, 169) solid 2px; outline-offset: 5px; }
+.wish-actions { display: flex; align-items: center; gap: 22px; margin-top: 27px; flex-wrap: wrap; }
+.wish-share { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 54px; padding: 10px 15px 10px 24px; border: 1px solid rgb(225, 228, 201); border-radius: 40px; background: rgb(225, 228, 201); color: rgb(36, 56, 42); font-size: 13px; font-weight: 500; box-shadow: rgba(18, 36, 24, 0.133) 0px 5px 20px; transition: transform 0.25s, background 0.25s, box-shadow 0.25s; }
+.wish-share svg { width: 30px; height: 30px; transition: transform 0.25s; }
+.wish-save { min-height: 44px; font-size: 12px; border-bottom: 1px solid rgba(201, 211, 171, 0.44); display: inline-flex; gap: 18px; align-items: center; }
+.wish-save > span:last-child { font-size: 20px; }
+.wish-more { display: inline-flex; min-height: 44px; gap: 18px; align-items: center; margin-top: 5px; color: rgb(199, 210, 182); font-size: 11px; }
+.wish-more[aria-expanded="true"] > span:last-child { transform: rotate(45deg); }
+.wish-copy .museum-wish-note { margin: 4px 0px 0px; font-size: 11px; line-height: 1.8; min-height: 20px; max-width: 47ch; }
+.wish-share-options { border-left: 1px solid rgba(201, 211, 171, 0.44); padding: 4px 0px 4px 18px; margin: 7px 0px 16px; max-width: 350px; }
+.wish-share-options > p:first-child { color: rgb(237, 240, 220); font-size: 13px; }
+.wish-share-options > p:nth-child(2) { color: rgb(199, 210, 182); font-size: 11px; line-height: 1.9; margin-top: 7px; }
+.wish-share-options > button { display: inline-flex; gap: 25px; align-items: center; font-size: 12px; min-height: 44px; margin-top: 7px; border-bottom: 1px solid rgba(201, 211, 171, 0.44); }
+.wish-copy-manual { display: block; font-size: 12px; margin-top: 12px; }
+.wish-copy-manual textarea { width: 100%; margin-top: 8px; padding: 12px; font: inherit; color: rgb(35, 56, 42); background: rgb(225, 228, 201); border: 0px; resize: vertical; }
+.museum .wish-copy .wish-continue { margin-top: 23px; font-size: 11px; border-color: rgba(201, 211, 171, 0.314); }
+.museum .wish-copy .wish-continue > [data-wish-i18n] { display: inline; font-size: inherit; transform: none; }
+.museum .wish-copy[lang="fa"], .museum .wish-keepsake[lang="fa"] { font-family: "Noto Sans Arabic", sans-serif; }
+.museum .wish-copy[lang="fa"] { text-align: right; }
+.museum .wish-copy[lang="fa"] h2 { font-family: "Noto Nastaliq Urdu", serif; font-size: clamp(32px, 3.5vw, 48px); line-height: 1.95; letter-spacing: 0px; margin-block: 12px 20px; }
+.museum .wish-copy[lang="fa"] .wish-intro { font-size: 14px; line-height: 2.1; }
+.museum .wish-copy[lang="fa"] .wish-kicker { letter-spacing: 0px; font-size: 12px; }
+.wish-copy[lang="fa"] .museum-wishes legend { margin-inline: 0px; }
+.wish-copy[lang="fa"] .wish-signature { margin-left: 0px; margin-right: 0px; }
+.wish-copy[lang="fa"] .wish-share-options { border-left: 0px; border-right: 1px solid rgba(201, 211, 171, 0.44); padding: 4px 18px 4px 0px; }
+.wish-keepsake[lang="fa"] figcaption > span:first-child { font-size: 11px; letter-spacing: 0px; }
+.wish-keepsake[lang="fa"] figcaption { font-size: 11px; }
+.wish-copy[lang="fa"] .wish-more { gap: 10px; }
+.wish-keepsake { width: 100%; max-width: 380px; margin-inline: auto; padding: 17px 17px 0px; }
+.wish-card-mount { position: relative; transform: rotate(2deg); box-shadow: rgba(16, 34, 23, 0.333) 0px 22px 48px; transition: transform 0.5s; }
+.wish-card-mount::before { content: ""; position: absolute; inset: -8px; border: 1px solid rgba(201, 211, 171, 0.333); pointer-events: none; }
+.wish-card-mount canvas { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; background: rgb(233, 235, 217); }
+.wish-keepsake figcaption { margin-top: 26px; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: rgb(195, 207, 174); font-size: 9px; }
+.wish-keepsake figcaption > span:first-child { letter-spacing: 0.12em; font-size: 8px; }
+.wish-tools[hidden], .wish-keepsake[hidden], .wish-share-options[hidden], .wish-copy-manual[hidden] { display: none; }
+.wish-actions button:disabled { opacity: 0.6; cursor: wait; }
+@media (hover: hover) and (pointer: fine) {
+.wish-share:not(:disabled):hover { background: rgb(241, 240, 219); transform: translateY(-2px); box-shadow: rgba(18, 36, 24, 0.267) 0px 9px 25px; }
+.wish-share:not(:disabled):hover svg { transform: translate(2px, -2px); }
+.wish-keepsake:hover .wish-card-mount { transform: rotate(0deg); }
+.wish-save:hover, .wish-more:hover { color: rgb(244, 242, 220); }
+}
+@media (min-width: 901px) and (max-height: 800px) {
+.museum .wish-copy h2 { font-size: 44px; margin: 12px 0px; }
+.wish-intro { font-size: 12px; line-height: 1.8; }
+.museum .wish-copy .museum-wishes { margin-top: 18px; }
+.wish-signature { margin-top: 15px; }
+.wish-actions { margin-top: 18px; }
+.museum .wish-copy .wish-continue { margin-top: 10px; }
+.wish-keepsake { max-width: 330px; }
+}
+@media (max-width: 760px) {
+.museum .reflection-inner.wish-layout { grid-template-columns: 1fr; gap: 0px; max-width: 470px; }
+.wish-copy { display: contents; }
+.museum .wish-copy h2 { font-size: clamp(38px, 8.5vw, 54px); margin: 18px 0px; }
+.wish-intro { font-size: 13px; }
+.wish-kicker { font-size: 9px; }
+.wish-keepsake { max-width: 330px; grid-row: 5; padding-inline: 14px; margin-block: 32px 8px; }
+.wish-actions { gap: 20px; }
+.wish-share { padding-left: 19px; gap: 20px; }
+.museum .wish-copy .museum-wishes > div { gap: 6px; }
+.museum .wish-copy .museum-wishes label { padding-inline: 10px; font-size: 11px; gap: 6px; }
+.museum .wish-copy[lang="fa"] h2 { font-size: 34px; }
+.wish-heading-meta { gap: 5px 12px; }
+.wish-language { gap: 7px; }
+}
+@media (max-width: 600px) {
+.opening-wish-invitation { margin-top: 6px; }
+.opening-wish-invitation a { min-height: 36px; font-size: 10px; }
+.opening-wish-invitation p { font-size: 8px; }
+}
+@media (max-width: 600px) and (max-height: 650px) {
+.museum .cosmos-copy > .museum-link { font-size: 10px; gap: 12px; vertical-align: top; margin-top: 6px; }
+.opening-wish-invitation { display: inline-block; vertical-align: top; margin: 6px 0px 0px 10px; max-width: 135px; }
+.opening-wish-invitation a { font-size: 9px; gap: 5px; }
+.opening-wish-invitation p { max-width: 132px; font-size: 7px; line-height: 1.4; }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+.opening-wish-invitation { margin-top: 0px; }
+.opening-wish-invitation a { min-height: 32px; font-size: 10px; }
+.opening-wish-invitation p { font-size: 8px; margin-top: 0px; }
+}
+@media (prefers-reduced-motion: reduce) {
+.wish-card-mount, .wish-share, .wish-share svg, .wish-copy .museum-wishes label { transition: none; }
+.wish-keepsake .wish-card-mount { transform: none; }
+}
+html[data-motion="reduced"] .wish-card-mount { transform: none; transition: none; }

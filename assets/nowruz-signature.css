@@ -1,0 +1,26 @@
+.nowruz-signature { position: absolute; z-index: 8; pointer-events: none; width: 340px; height: 146px; left: var(--hero-earth-x,74%); top: max(calc(var(--journey-header) + 10px),calc(var(--hero-earth-y,50vh) - var(--hero-earth-size,400px) / 2 - 142px)); transform: translateX(-50%) translate3d(calc(var(--earth-px,0) * -5px),calc(var(--earth-py,0) * -3px),0); opacity: clamp(0,calc(1 - var(--sky-handoff,0)),1); }
+.nowruz-signature-word { position: relative; display: block; width: 100%; text-align: center; font-family: "Noto Nastaliq Urdu", serif; font-weight: 400; font-size: clamp(64px, 6.5vw, 100px); line-height: 1.45; letter-spacing: 0px; color: rgb(228, 229, 202); text-shadow: rgba(21, 36, 29, 0.333) 0px 3px 12px; }
+.nowruz-signature-lines { position: absolute; inset: 0px; width: 100%; height: 100%; max-width: none; stroke: rgb(206, 214, 165); stroke-width: 0.7; opacity: 0.65; }
+.shared-nowruz-signature { position: fixed; }
+.nowruz-signature[hidden] { display: none; }
+@media (max-height: 850px) and (min-width: 701px) {
+.nowruz-signature { width: 200px; height: 96px; left: calc(var(--hero-earth-x,74%) + var(--hero-earth-size,300px) * .4); top: calc(var(--journey-header) + 6px); }
+.nowruz-signature-word { font-size: 56px; line-height: 1.6; }
+}
+@media (max-width: 700px) and (orientation: portrait) {
+.nowruz-signature { width: 150px; height: 102px; left: calc(var(--hero-earth-x,50%) + var(--hero-earth-size,190px) * .31); top: calc(var(--hero-earth-y,50vh) - var(--hero-earth-size,190px) * .47 - 30px); }
+.nowruz-signature-word { font-size: 50px; line-height: 1.8; }
+.nowruz-signature-lines { stroke-width: 0.85; }
+}
+@media (max-width: 360px) and (max-height: 650px) and (orientation: portrait) {
+.nowruz-signature { width: 105px; height: 80px; left: auto; right: 8px; top: calc(var(--journey-header) + 32px); transform: none; }
+.nowruz-signature-word { font-size: 36px; line-height: 1.9; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+.nowruz-signature { width: 120px; height: 76px; left: calc(var(--hero-earth-x,74%) + var(--hero-earth-size,120px) * .85); top: calc(var(--journey-header) + 5px); }
+.nowruz-signature-word { font-size: 37px; line-height: 1.8; }
+}
+html[data-motion="reduced"] .nowruz-signature { transform: translateX(-50%); }
+@media (max-width: 360px) and (max-height: 650px) and (orientation: portrait) {
+html[data-motion="reduced"] .nowruz-signature { transform: none; }
+}
